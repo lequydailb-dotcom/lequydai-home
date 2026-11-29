@@ -47,7 +47,7 @@ def trang(b):
 <meta name="description" content="{html.escape(b['mo_ta'])}">
 <meta property="og:title" content="{html.escape(b['tieu_de'])}"><meta property="og:description" content="{html.escape(b['mo_ta'])}">
 <meta property="og:image" content="https://lequydai.com/bai-viet/anh/{b['slug']}.jpg"><meta property="og:type" content="article">
-<link rel="canonical" href="https://lequydai.com/bai-viet/{b['slug']}/"><meta property="og:url" content="https://lequydai.com/bai-viet/{b['slug']}/">
+<link rel="canonical" href="https://lequydai.com/bai-viet/{b['slug']}/"><meta property="og:url" content="https://lequydai.com/bai-viet/{b['slug']}/"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:site_name" content="ĐẠI LÊ AI"><meta property="og:locale" content="vi_VN"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/cover-square.jpg?v=20261105">{FONT}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body>{DAU}
@@ -78,7 +78,7 @@ open(f'{D}/index.html', 'w').write(f'''<!DOCTYPE html>
 <html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blog AI cho người bán hàng online: dễ làm, làm được ngay – ĐẠI LÊ AI</title>
 <meta name="description" content="Bài hướng dẫn dùng ChatGPT hoặc Claude cho người kinh doanh một mình: trả lời khách, viết bài, làm video, làm trang web, chatbot Zalo. Đọc 5 phút, làm được ngay.">
-<link rel="canonical" href="https://lequydai.com/bai-viet/"><meta property="og:title" content="Blog AI cho người bán hàng online – ĐẠI LÊ AI"><meta property="og:description" content="Đọc 5 phút, làm được ngay."><meta property="og:image" content="https://lequydai.com/img/cover-square.jpg"><meta property="og:url" content="https://lequydai.com/bai-viet/">
+<link rel="canonical" href="https://lequydai.com/bai-viet/"><meta property="og:title" content="Blog AI cho người bán hàng online – ĐẠI LÊ AI"><meta property="og:description" content="Đọc 5 phút, làm được ngay."><meta property="og:image" content="https://lequydai.com/img/chia-se/trang-chu.jpg?v=20261129"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://lequydai.com/bai-viet/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/img/cover-square.jpg?v=20261105">{FONT}</head>
 <body>{DAU}
 <main class="khoi"><div class="khung">
