@@ -46,6 +46,8 @@ async def main():
             l = (x['bia'].split('|') + ['', '', ''])[:3]
             h = T % dict(D=D, R=R, cd=x['cd'], anh=x.get('anh', 'dai-cuoi.jpg'), t=f"{l[0]}<br><span class='v'>{l[1]}</span><br>{l[2]}")
             open('/tmp/_bia.html', 'w').write(h); await pg.goto('file:///tmp/_bia.html'); await pg.wait_for_timeout(400)
+            # Tiêu đề tràn quá 3 dòng thì tự thu nhỏ chữ cho vừa (02-12-2026)
+            await pg.evaluate("()=>{const h=document.querySelector('h1');let s=64;while(h.offsetHeight>232&&s>38){s-=2;h.style.fontSize=s+'px'}}")
             await pg.screenshot(path=f"{D}/anh/{x['slug']}.jpg", type='jpeg', quality=86); print('bìa', x['slug'])
         await b.close()
 asyncio.run(main())

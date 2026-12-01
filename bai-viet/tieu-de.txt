@@ -1,0 +1,14 @@
+# DANH SÁCH TIÊU ĐỀ CHỜ VIẾT (dùng khi kho bài viết sẵn đã hết và đã có khoá Gemini)
+# Mỗi dòng một bài, dạng:  Chuyên mục | Tiêu đề | từ khoá
+# Chuyên mục phải đúng một trong: Công cụ AI miễn phí · Chatbot Zalo chăm khách · Làm video bằng AI · Vận hành bằng Agent · Vibe Coding
+# Máy lấy dòng trên cùng, viết xong thì tự xoá dòng đó. Hết danh sách, Gemini tự chọn chủ đề theo 5 chuyên mục.
+Làm video bằng AI | Làm video giới thiệu sản phẩm bằng AI khi bạn ngại lên hình | làm video không cần lên hình
+Công cụ AI miễn phí | Ghi âm ý tưởng lúc đang bán hàng rồi biến thành bài đăng | ghi âm thành bài viết
+Làm video bằng AI | Viết lời thoại video 30 giây cho sản phẩm bằng ChatGPT hoặc Claude | viết lời thoại video bán hàng
+Vận hành bằng Agent | Một buổi sáng thứ Hai của người bán hàng có trợ lý AI | trợ lý AI cho người bán hàng
+Chatbot Zalo chăm khách | Khách hỏi giá rồi im lặng: ba tin nhắn nhắc khéo | khách hỏi giá rồi im lặng
+Vibe Coding | Tự làm trang đặt hàng đơn giản cho shop nhỏ khi không biết code | tự làm trang đặt hàng
+Làm video bằng AI | Năm lỗi thường gặp khi mới làm video bằng AI và cách tránh | lỗi làm video AI
+Công cụ AI miễn phí | Tóm tắt ảnh chụp màn hình tin nhắn khách thành việc cần làm | tóm tắt ảnh chụp màn hình
+Vận hành bằng Agent | Giao việc cho AI theo giờ: việc nào nên hẹn sáng, việc nào hẹn tối | hẹn giờ cho AI làm việc
+Chatbot Zalo chăm khách | Viết lời chào tự động trên Zalo sao cho khách muốn nhắn tiếp | lời chào tự động Zalo

@@ -1,0 +1,13 @@
+{
+ "slug": "co-tro-ly-ai-tuan-dau-nen-lam-gi",
+ "cd": "Vận hành bằng Agent",
+ "tieu_de": "Có trợ lý AI rồi, tuần đầu nên làm những việc gì",
+ "bia": "Có trợ lý AI rồi|Tuần đầu làm gì|mỗi ngày một việc",
+ "mo_ta": "Tuần đầu dùng trợ lý AI: mỗi ngày một việc nhỏ, từ giới thiệu shop, nạp bảng giá, soạn tin trả lời tới viết bài đăng và ghi chép cuối ngày.",
+ "tra_loi": "Tuần đầu đừng giao việc lớn. Mỗi ngày giao một việc nhỏ: giới thiệu shop cho trợ lý, nạp bảng giá, soạn tin trả lời, viết bài đăng, ghi chép cuối ngày. Cuối tuần bạn biết việc nào đáng giao lâu dài.",
+ "than": "<p>Bạn vừa bắt đầu dùng ChatGPT hoặc Claude làm trợ lý cho việc bán hàng. Mở ra, gõ vài câu, thấy trả lời chung chung, rồi để đó.</p><p>Trợ lý mới cũng như nhân viên mới: tuần đầu phải được giới thiệu việc. Bảy ngày dưới đây, mỗi ngày chỉ mười lăm phút.</p><h2>Ngày 1: giới thiệu shop của bạn</h2><p>Viết một đoạn: bạn bán gì, cho ai, giọng nói chuyện với khách thế nào. Lưu lại để lần nào giao việc cũng dán vào đầu.</p><h2>Ngày 2: nạp bảng giá và chính sách</h2><p>Giá, phí ship, đổi trả. Dặn rõ: chỉ trả lời theo tài liệu này, không tự nghĩ ra giá.</p><h2>Ngày 3: soạn tin trả lời khách</h2><p>Dán năm tin khách thật, nhờ soạn câu trả lời. Sửa những chỗ chưa giống bạn và nói cho trợ lý biết bạn sửa gì.</p><h2>Ngày 4: viết bài đăng</h2><p>Đưa vài ý thô về một sản phẩm, nhờ viết ba kiểu bài. Chọn một, chỉnh lại, đăng.</p><h2>Ngày 5: soạn tin nhắc khách</h2><p>Khách hỏi rồi im, khách chưa chuyển khoản. Nhờ soạn tin nhắc nhẹ nhàng, không ép.</p><h2>Ngày 6: ghi chép cuối ngày</h2><p>Kể lại hôm nay đã làm gì, nhờ tóm thành ba dòng và việc cần làm ngày mai. Dán vào bảng Google Sheets.</p><h2>Ngày 7: nhìn lại</h2><p>Việc nào trợ lý làm tốt, việc nào bạn vẫn phải sửa nhiều. Giữ việc tốt làm hằng ngày, việc chưa tốt thì bổ sung thông tin rồi thử lại.</p><p>Ví dụ một bạn bán phụ kiện điện thoại: sau tuần đầu, bạn ấy giữ lại ba việc giao hằng ngày là soạn tin trả lời, viết bài và ghi chép. Chốt giá và xử lý phàn nàn vẫn tự làm.</p><p>Bạn định giao việc gì cho trợ lý đầu tiên? Nhắn tôi qua Zalo 0972 782 782, hoặc vào nhóm Zalo để hỏi thêm.</p>",
+ "o": [
+  "vanhanh",
+  "congcu"
+ ]
+}

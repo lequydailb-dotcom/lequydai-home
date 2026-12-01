@@ -1,0 +1,13 @@
+{
+ "slug": "tu-dung-tro-ly-cham-khach-khong-biet-code",
+ "cd": "Vibe Coding",
+ "tieu_de": "Tự dựng trợ lý chăm khách bằng AI khi không biết code: lộ trình từng bước",
+ "bia": "Không biết code?|Vẫn tự dựng được|trợ lý chăm khách",
+ "mo_ta": "Lộ trình tự làm trợ lý chăm khách bằng AI cho người không biết code: gom câu hỏi, viết bộ trả lời, dựng bản nháp, thử rồi mới chạy thật.",
+ "tra_loi": "Được, nếu bạn đi từng bước nhỏ: gom câu hỏi khách hay hỏi, viết bộ câu trả lời chuẩn, nhờ ChatGPT hoặc Claude dựng bản nháp, thử với chính mình rồi mới cho gặp khách.",
+ "than": "<p>Bạn bán hàng một mình, tối nào cũng ngồi trả lời những câu giống nhau: còn hàng không, giá bao nhiêu, ship mấy ngày. Bạn muốn có trợ lý trả lời giúp nhưng nghĩ rằng phải biết lập trình.</p><p>Không cần. Việc khó nhất không phải là viết mã, mà là biết rõ khách hay hỏi gì và bạn muốn trả lời thế nào. Phần đó chỉ bạn làm được.</p><h2>Bước 1: gom câu hỏi thật của khách</h2><p>Mở tin nhắn một tuần gần nhất, chép ra những câu khách hỏi nhiều. Thường chỉ quanh quẩn mười đến hai mươi câu.</p><h2>Bước 2: viết câu trả lời chuẩn của bạn</h2><p>Mỗi câu hỏi một câu trả lời, đúng giọng bạn vẫn nói với khách. Ghi rõ luôn những việc trợ lý không được tự quyết như giảm giá, đổi trả.</p><h2>Bước 3: nhờ ChatGPT hoặc Claude dựng bản nháp</h2><p>Bạn dán bộ câu hỏi và câu trả lời vào, nói rõ: \"Hãy đóng vai trợ lý của shop tôi, chỉ trả lời theo tài liệu này, câu nào không có thì nói để chủ shop trả lời sau.\" Vậy là bạn đã có bản nháp đầu tiên.</p><h2>Bước 4: tự đóng vai khách để thử</h2><p>Hỏi những câu khó, câu lạc đề, câu mặc cả. Chỗ nào trợ lý trả lời sai thì bổ sung vào tài liệu. Thử vài vòng là thấy nó chắc dần.</p><h2>Bước 5: cho chạy ở chế độ nháp</h2><p>Trợ lý soạn, bạn đọc rồi mới gửi. Khi thấy nó soạn đúng đều, bạn mới giao thêm việc.</p><p>Ví dụ một shop bán đồ handmade: tuần đầu chỉ giao trợ lý trả lời câu hỏi về giá và thời gian làm hàng. Hai loại câu đó đã chiếm phần lớn tin nhắn mỗi ngày.</p><h2>Muốn đi xa hơn</h2><p>Khi đã quen, bạn có thể tự làm bot gắn vào Zalo hay Facebook, mỗi ngày một bước nhỏ, vẫn không cần biết code từ trước.</p><p>Bạn đang kẹt ở bước nào? Nhắn tôi qua Zalo 0972 782 782, hoặc vào nhóm Zalo để hỏi thêm.</p>",
+ "o": [
+  "vibe",
+  "vanhanh"
+ ]
+}

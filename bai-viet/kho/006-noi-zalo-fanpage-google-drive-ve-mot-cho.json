@@ -1,0 +1,13 @@
+{
+ "slug": "noi-zalo-fanpage-google-drive-ve-mot-cho",
+ "cd": "Công cụ AI miễn phí",
+ "tieu_de": "Nối Zalo, fanpage và Google Drive về một chỗ: người bán hàng được gì",
+ "bia": "Zalo, fanpage, Drive|Gom về một chỗ|đỡ tìm, đỡ sót",
+ "mo_ta": "Gom thông tin từ Zalo, fanpage và Google Drive về một chỗ giúp người bán hàng đỡ tìm, đỡ sót khách và trả lời nhất quán hơn.",
+ "tra_loi": "Bạn được ba thứ: tìm thông tin nhanh hơn, không sót khách giữa các kênh, và câu trả lời nhất quán. Bắt đầu đơn giản bằng một thư mục Google Drive và một bảng Google Sheets dùng chung cho mọi kênh.",
+ "than": "<p>Khách nhắn trên Zalo hỏi lại đơn tuần trước, bảng giá nằm trong một tệp ở đâu đó, còn ảnh sản phẩm thì ở điện thoại. Mỗi lần trả lời bạn phải mở ba chỗ.</p><p>Mất thời gian nhất không phải là trả lời, mà là đi tìm. Gom mọi thứ về một chỗ là bước dọn nhà trước khi nghĩ tới tự động hoá.</p><h2>Một chỗ là chỗ nào</h2><p>Với người bán hàng nhỏ, Google Drive là đủ và miễn phí. Một thư mục cho bảng giá và chính sách, một thư mục cho ảnh sản phẩm, một bảng Google Sheets ghi khách và đơn.</p><h2>Được gì thứ nhất: tìm nhanh</h2><p>Khách hỏi gì bạn cũng biết mở đúng một chỗ. Người phụ bán cùng bạn cũng dùng chung chỗ đó, không phải hỏi lại.</p><h2>Được gì thứ hai: không sót khách</h2><p>Khách từ Zalo hay fanpage đều được ghi vào cùng một bảng, có ngày hỏi và việc cần làm tiếp. Cuối ngày nhìn bảng là biết còn ai chưa được trả lời.</p><h2>Được gì thứ ba: trả lời nhất quán</h2><p>Giá và chính sách chỉ có một bản. Bạn sửa một nơi, mọi kênh trả lời giống nhau, không còn cảnh Zalo báo một giá, fanpage báo một giá.</p><h2>AI vào cuộc ở đâu</h2><p>Khi thông tin đã gọn, bạn dán bảng giá và chính sách vào ChatGPT hoặc Claude để nhờ soạn câu trả lời. Tài liệu càng gọn, câu soạn ra càng đúng.</p><p>Ví dụ một shop bán trà: chủ shop gom bảng giá, phí ship và mười câu hỏi hay gặp vào một tệp. Từ đó mọi tin nhắn đều được soạn dựa trên đúng tệp này.</p><h2>Bắt đầu trong một buổi</h2><p>Tạo thư mục, chuyển bảng giá vào, lập bảng khách với bốn cột: tên, kênh, hỏi gì, việc tiếp theo. Vậy là đủ để chạy.</p><p>Thông tin bán hàng của bạn đang nằm rải ở mấy chỗ? Nhắn tôi qua Zalo 0972 782 782, hoặc vào nhóm Zalo để hỏi thêm.</p>",
+ "o": [
+  "congcu",
+  "vanhanh"
+ ]
+}

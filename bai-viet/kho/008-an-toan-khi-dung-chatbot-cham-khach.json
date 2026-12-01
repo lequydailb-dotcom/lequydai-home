@@ -1,0 +1,13 @@
+{
+ "slug": "an-toan-khi-dung-chatbot-cham-khach",
+ "cd": "Chatbot Zalo chăm khách",
+ "tieu_de": "An toàn khi dùng chatbot chăm khách: những điều bạn vẫn nên tự quyết",
+ "bia": "Dùng chatbot an toàn|5 việc tự quyết|đừng giao cho máy",
+ "mo_ta": "Dùng chatbot chăm khách an toàn: năm việc bạn vẫn nên tự quyết gồm giá, lời hứa, khiếu nại, thông tin khách và câu trả lời cuối cùng.",
+ "tra_loi": "Chatbot nên soạn, bạn nên quyết. Năm việc đừng giao hẳn cho máy: giảm giá, lời hứa về giao hàng, xử lý khiếu nại, thông tin riêng của khách, và việc đọc lại trước khi gửi trong giai đoạn đầu.",
+ "than": "<p>Bạn muốn dùng chatbot trả lời khách cho đỡ việc, nhưng lo: lỡ nó nói sai giá, hứa bừa với khách, hay để lộ thông tin thì sao?</p><p>Nỗi lo đó đúng. Chatbot là công cụ soạn nhanh, không phải người chịu trách nhiệm. Dùng an toàn nghĩa là vạch rõ việc nào máy làm, việc nào bạn giữ.</p><h2>Việc 1: giá và giảm giá</h2><p>Máy chỉ được báo giá theo bảng giá bạn đưa. Khách mặc cả thì máy trả lời sẽ báo lại chủ shop, không tự giảm.</p><h2>Việc 2: lời hứa về giao hàng</h2><p>Ngày giao, giờ giao phụ thuộc bên vận chuyển. Để máy nói thời gian dự kiến chung, còn cam kết cụ thể bạn tự trả lời.</p><h2>Việc 3: khiếu nại và hoàn tiền</h2><p>Khách đang bực cần người thật. Dặn máy gặp từ như hỏng, chậm, trả hàng thì chuyển cho bạn.</p><h2>Việc 4: thông tin của khách</h2><p>Số điện thoại, địa chỉ của khách chỉ dùng để giao hàng. Đừng dán danh sách khách vào những công cụ bạn chưa rõ. Khi nhờ ChatGPT hoặc Claude soạn tin, bạn có thể bỏ tên và số điện thoại đi trước.</p><h2>Việc 5: đọc lại trước khi gửi</h2><p>Giai đoạn đầu hãy để chế độ nháp: máy soạn, bạn duyệt rồi mới gửi. Khi thấy máy soạn đúng đều ở loại câu nào thì mới cho tự gửi loại câu đó.</p><p>Ví dụ một shop bán đồ ăn vặt: chatbot tự trả lời giờ mở cửa và cách đặt hàng, còn mọi câu về hoàn tiền đều hiện thông báo để chủ shop trả lời.</p><h2>Một lần mỗi tuần</h2><p>Đọc lại vài cuộc trò chuyện máy đã trả lời. Câu nào chưa ổn thì sửa trong tài liệu, tuần sau máy trả lời đúng hơn.</p><p>Bạn lo nhất điều gì khi để máy trả lời khách? Nhắn tôi qua Zalo 0972 782 782, hoặc vào nhóm Zalo để hỏi thêm.</p>",
+ "o": [
+  "zaloai",
+  "vanhanh"
+ ]
+}

@@ -1,0 +1,48 @@
+# Đăng một bài blog mỗi ngày, không cần Claude.
+# Bài lấy từ bai-viet/kho/ (viết sẵn); hết kho thì Gemini viết nếu đã có khoá GEMINI_API_KEY trong Settings > Secrets.
+name: Dang bai blog moi ngay
+on:
+  schedule:
+    - cron: '7 23 * * *'   # 06:07 sáng giờ Việt Nam
+    - cron: '7 2 * * *'    # 09:07 sáng: chạy lại phòng khi lần đầu bị GitHub bỏ lỡ (đã có bài thì tự dừng)
+  workflow_dispatch:
+    inputs:
+      ngay:
+        description: 'Ngày của bài (yyyy-mm-dd). Bỏ trống = hôm nay'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: blog
+  cancel-in-progress: false
+jobs:
+  dang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cai cong cu ve anh bia
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Dang bai
+        id: dang
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          NGAY: ${{ github.event.inputs.ngay }}
+        run: python3 bai-viet/_dang.py
+      - name: Day len trang
+        if: always()
+        run: |
+          git config user.name "Blog tu dong"
+          git config user.email "blog@lequydai.com"
+          git add -A bai-viet sitemap.xml
+          if git diff --cached --quiet; then echo "Khong co gi moi"; else
+            git commit -m "Blog tự động: bài ${{ steps.dang.outputs.ngay }} ${{ steps.dang.outputs.slug }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

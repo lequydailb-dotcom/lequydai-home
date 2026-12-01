@@ -1,0 +1,13 @@
+{
+ "slug": "28-ngay-vibe-coding-lo-trinh-tu-lam-bot",
+ "cd": "Vibe Coding",
+ "tieu_de": "28 ngày Vibe Coding: lộ trình tự làm bot chăm khách cho người không biết code",
+ "bia": "28 ngày Vibe Coding|Tự làm bot chăm khách|mỗi ngày một bước",
+ "mo_ta": "Vibe Coding là nói cho AI biết bạn muốn gì để AI viết mã giúp. Lộ trình 28 ngày, mỗi ngày một bước nhỏ, để tự làm bot chăm khách.",
+ "tra_loi": "Vibe Coding là cách bạn mô tả điều mình muốn bằng lời, ChatGPT hoặc Claude viết mã giúp. Đi bốn chặng: làm quen, dựng bot biết trả lời, gắn vào kênh bán, rồi thử và sửa. Mỗi ngày một bước nhỏ.",
+ "than": "<p>Bạn bán hàng, không học lập trình, nhưng muốn có một con bot trả lời khách theo đúng cách của shop mình. Thuê người làm thì tốn, mà sửa gì cũng phải nhờ.</p><p>Có một cách khác: bạn nói điều mình muốn, AI viết mã, bạn thử và nói tiếp chỗ cần sửa. Cách làm đó gọi là Vibe Coding.</p><h2>Chặng 1: làm quen</h2><p>Tập mô tả rõ điều mình muốn cho ChatGPT hoặc Claude, làm thử một trang nhỏ, một công cụ nhỏ. Mục tiêu là hết sợ, thấy được mình làm ra thứ chạy được.</p><h2>Chặng 2: bot biết trả lời</h2><p>Nạp thông tin shop: sản phẩm, giá, chính sách. Bot trả lời theo đúng tài liệu đó, câu nào không biết thì báo chuyển cho chủ shop.</p><h2>Chặng 3: gắn vào kênh bán</h2><p>Đưa bot tới nơi khách nhắn, như Zalo hay Facebook. Đây là chặng cần kiên nhẫn nhất, đi chậm từng bước là qua.</p><h2>Chặng 4: thử và sửa</h2><p>Tự đóng vai khách, hỏi đủ kiểu. Chỗ nào bot trả lời chưa ổn thì nói lại với AI để sửa. Bạn không cần đọc hiểu mã, chỉ cần nói rõ mình thấy gì và muốn gì.</p><h2>Vì sao chia từng ngày</h2><p>Người bận bán hàng khó ngồi học một lèo. Mỗi ngày một bước nhỏ, làm xong thấy kết quả, hôm sau mới muốn làm tiếp.</p><p>Ví dụ một bạn bán cây cảnh: tuần đầu làm được trang giới thiệu shop, tuần hai có bot trả lời câu hỏi về cách chăm cây, sau đó mới gắn vào kênh nhắn tin.</p><h2>Điều cần biết trước</h2><p>Sẽ có ngày bị lỗi và phải thử lại. Đó là chuyện bình thường. Chép nguyên thông báo lỗi cho AI, nó sẽ chỉ bạn cách sửa.</p><p>Bạn muốn con bot đầu tiên của mình làm việc gì? Nhắn tôi qua Zalo 0972 782 782, hoặc vào nhóm Zalo để hỏi thêm.</p>",
+ "o": [
+  "vibe",
+  "vanhanh"
+ ]
+}
