@@ -100,7 +100,7 @@ def _ngay(b):
         d, m, y = b['ngay'].split('/'); return f'{y}-{int(m):02d}-{int(d):02d}'
     except Exception:
         return _dt.date.today().isoformat()
-_goc = ['', 'bai-viet/', 'zalo-ai/', 'zalo-ai/mua/', 'naoso/', 'congcu/', 'congcu/giong/', 'congcu/go-bang-giong/', 'congcu/don-may/', 'congcu/cat-nhanh/']
+_goc = ['', 'bai-viet/', 'chuyen-giao/', 'zalo-ai/', 'zalo-ai/mua/', 'naoso/', 'congcu/', 'congcu/giong/', 'congcu/go-bang-giong/', 'congcu/don-may/', 'congcu/cat-nhanh/']
 _u = [f'<url><loc>https://lequydai.com/{p}</loc><lastmod>{_dt.date.today().isoformat()}</lastmod></url>' for p in _goc]
 _u += [f'<url><loc>https://lequydai.com/bai-viet/{b["slug"]}/</loc><lastmod>{_ngay(b)}</lastmod></url>' for b in BAI]
 open(f'{D}/../sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(_u) + '\n</urlset>\n')
