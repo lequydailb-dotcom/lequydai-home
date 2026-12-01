@@ -424,6 +424,23 @@
     "zaloai"
    ],
    "anh": "blog/anh-14.jpg"
+  },
+  {
+   "slug": "khach-phan-nan-tren-fanpage-cach-tra-loi",
+   "cd": "Chatbot Zalo chăm khách",
+   "tieu_de": "Khách phàn nàn trên fanpage: cách trả lời để giữ được khách",
+   "bia": "Khách phàn nàn?|Trả lời 4 bước|để giữ được khách",
+   "mo_ta": "Khách phàn nàn trên fanpage, trả lời theo bốn bước: ghi nhận, hỏi rõ, hẹn một việc cụ thể, chuyển sang tin nhắn riêng.",
+   "tra_loi": "Đừng cãi và đừng giải thích ngay. Ghi nhận cảm xúc của khách trước, mời khách nhắn riêng để gửi mã đơn, hẹn một việc cụ thể kèm thời gian rồi làm đúng như đã hẹn.",
+   "than": "<p>Một khách để lại bình luận chê hàng giao chậm ngay dưới bài đăng. Bạn đọc xong thấy nóng mặt, muốn cãi lại. Quen không?</p><p>Bình luận phàn nàn công khai thực ra là cơ hội. Người khác đang xem bạn xử lý thế nào. Một câu trả lời bình tĩnh giữ được cả khách đó lẫn người đang xem.</p><h2>Bước 1: ghi nhận trước, giải thích sau</h2><p>Đừng mở đầu bằng lý do. Hãy nói: \"Dạ em xin lỗi vì chị phải chờ lâu, em hiểu chị đang sốt ruột ạ.\" Khách cần thấy mình được nghe trước khi nghe bạn giải thích.</p><h2>Bước 2: hỏi rõ việc</h2><p>Chưa biết chuyện gì thì đừng hứa gì. Mời khách nhắn tin riêng để gửi mã đơn, bạn kiểm tra cụ thể rồi mới trả lời tiếp.</p><h2>Bước 3: hẹn một việc cụ thể</h2><p>Ví dụ: \"Em kiểm tra với bên vận chuyển và nhắn lại chị trong hôm nay ạ.\" Hẹn gì thì phải làm đúng như vậy. Một lời hẹn nhỏ làm đúng đáng giá hơn mười lời xin lỗi.</p><h2>Bước 4: đưa chuyện sang tin nhắn riêng</h2><p>Chi tiết đơn hàng, tiền hoàn hay đổi trả nên trao đổi riêng, không viết công khai dưới bài.</p><h2>Nhờ ChatGPT hoặc Claude soạn nháp</h2><p>Bạn dán bình luận của khách vào, nhờ soạn ba cách trả lời theo bốn bước trên, giọng nhẹ nhàng. Bạn chọn một câu, sửa cho giống cách mình nói rồi mới đăng.</p><p>Ví dụ trang bán mỹ phẩm, khách chê son giao chậm. Bạn trả lời công khai một câu ngắn, mời nhắn riêng, rồi trong tin nhắn hỏi mã đơn và hẹn giờ báo lại. Khách thấy được tôn trọng nên dịu xuống.</p><h2>Chuyện bạn vẫn tự quyết</h2><p>Bồi thường, hoàn tiền và mọi lời hứa với khách là việc của bạn. Máy soạn nhanh, nhưng bạn đọc lại trước khi gửi.</p><p>Bạn đang xử lý bình luận chê thế nào? Nhắn tôi qua Zalo 0972 782 782, hoặc vào nhóm Zalo để hỏi thêm.</p>",
+   "o": [
+    "zaloai",
+    "vanhanh"
+   ],
+   "phut": 2,
+   "ngay": "03/12/2026",
+   "iso": "2026-12-03",
+   "anh": "blog/anh-13.jpg"
   }
  ],
  "khoa_hoc": [
