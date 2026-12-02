@@ -39,7 +39,7 @@ def o_html(k):
 
 def trang(b):
     lien = [x for x in BAI if x['slug'] != b['slug']][:2]
-    ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": b['tieu_de'], "description": b['mo_ta'], "datePublished": b['iso'], "author": {"@type": "Person", "name": "Lê Quý Đại"}, "image": f"https://lequydai.com/bai-viet/anh/{b['slug']}.jpg", "publisher": {"@type": "Organization", "name": "ĐẠI LÊ AI", "logo": {"@type": "ImageObject", "url": "https://lequydai.com/img/logo-duong.png"}}, "mainEntityOfPage": f"https://lequydai.com/bai-viet/{b['slug']}/", "dateModified": b['iso']}
+    ld = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": b['tieu_de'], "description": b['mo_ta'], "datePublished": b['iso'], "author": {"@type": "Person", "@id": "https://lequydai.com/gioi-thieu/#dai", "name": "Lê Quý Đại", "alternateName": "Đại Lê", "url": "https://lequydai.com/gioi-thieu/"}, "image": f"https://lequydai.com/bai-viet/anh/{b['slug']}.jpg", "publisher": {"@type": "Organization", "name": "ĐẠI LÊ AI", "logo": {"@type": "ImageObject", "url": "https://lequydai.com/img/logo-duong.png"}}, "mainEntityOfPage": f"https://lequydai.com/bai-viet/{b['slug']}/", "dateModified": b['iso']}
     the = ''.join(f'<a class="the-bai" href="/bai-viet/{x["slug"]}/"><img src="/bai-viet/anh/{x["slug"]}.jpg" alt="" loading="lazy"><div class="nd"><span class="nhan">{x["cd"]}</span><h3>{x["tieu_de"]}</h3></div></a>' for x in lien)
     return f'''<!DOCTYPE html>
 <html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -53,7 +53,7 @@ def trang(b):
 <body>{DAU}
 <main><article class="bai">
 <a class="nho" href="/bai-viet/" style="text-decoration:none">← Blog</a>
-<div class="meta"><span class="cd">{b['cd']}</span><span>{b['phut']} phút đọc</span><span>Ngày {b['ngay']}</span></div>
+<div class="meta"><span class="cd">{b['cd']}</span><span>{b['phut']} phút đọc</span><span>Ngày {b['ngay']}</span><span>Viết bởi <a href="/gioi-thieu/" rel="author">Đại Lê</a></span></div>
 <h1>{b['tieu_de']}</h1>
 <p class="phu">{b['mo_ta']}</p>
 <div class="bia"><img src="/bai-viet/anh/{b['slug']}.jpg" alt="{html.escape(b['tieu_de'])}"></div>
@@ -100,7 +100,7 @@ def _ngay(b):
         d, m, y = b['ngay'].split('/'); return f'{y}-{int(m):02d}-{int(d):02d}'
     except Exception:
         return _dt.date.today().isoformat()
-_goc = ['', 'bai-viet/', 'chuyen-giao/', 'zalo-ai/', 'zalo-ai/mua/', 'naoso/', 'congcu/', 'congcu/giong/', 'congcu/go-bang-giong/', 'congcu/don-may/', 'congcu/cat-nhanh/']
+_goc = ['', 'gioi-thieu/', 'bai-viet/', 'chuyen-giao/', 'zalo-ai/', 'zalo-ai/mua/', 'naoso/', 'congcu/', 'congcu/giong/', 'congcu/go-bang-giong/', 'congcu/don-may/', 'congcu/cat-nhanh/']
 _u = [f'<url><loc>https://lequydai.com/{p}</loc><lastmod>{_dt.date.today().isoformat()}</lastmod></url>' for p in _goc]
 _u += [f'<url><loc>https://lequydai.com/bai-viet/{b["slug"]}/</loc><lastmod>{_ngay(b)}</lastmod></url>' for b in BAI]
 open(f'{D}/../sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(_u) + '\n</urlset>\n')
