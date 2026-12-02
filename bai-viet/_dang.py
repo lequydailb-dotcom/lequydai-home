@@ -78,7 +78,7 @@ def hoan_thien(b, ngay):
 def goi(url, khoa, body=None):
     rq = urllib.request.Request(url, data=json.dumps(body).encode() if body else None,
                                 headers={'x-goog-api-key': khoa, 'Content-Type': 'application/json'})
-    with urllib.request.urlopen(rq, timeout=240) as r: return json.loads(r.read().decode())
+    with urllib.request.urlopen(rq, timeout=150) as r: return json.loads(r.read().decode())
 
 
 def ds_mo_hinh(khoa):
@@ -96,6 +96,9 @@ def ds_mo_hinh(khoa):
     return [t for _, t in sorted(ung, reverse=True)][:3] + ['gemini-flash-latest']
 
 
+HAN_GEMINI = [0]   # mốc giờ phải dừng chờ Gemini để còn kịp lấy bài dự phòng
+
+
 def goi_gemini(khoa, body):
     """Gọi Gemini; máy chủ bận (429, 500, 503) thì chờ rồi thử lại, vẫn bận thì đổi sang mô hình kế tiếp."""
     import time
@@ -103,6 +106,7 @@ def goi_gemini(khoa, body):
     ds = ds_mo_hinh(khoa); print('Thử lần lượt:', ', '.join(ds))
     for mh in ds:
         for lan in range(2):
+            if HAN_GEMINI[0] and time.time() > HAN_GEMINI[0]: raise TimeoutError('quá thời gian dành cho Gemini')
             try:
                 kq = goi(f'https://generativelanguage.googleapis.com/v1beta/models/{mh}:generateContent', khoa, body)
                 print('Mô hình Gemini:', mh); return kq
@@ -171,8 +175,10 @@ def main():
     khoa = os.environ.get('GEMINI_API_KEY', '').strip()
 
     def tu_gemini():
-        de, vi_tri = de_bai_ke(); loi_truoc = ''
+        import time
+        de, vi_tri = de_bai_ke(); loi_truoc = ''; HAN_GEMINI[0] = time.time() + 420   # tối đa 7 phút cho Gemini
         for lan in range(4):
+            if time.time() > HAN_GEMINI[0]: print('Hết 7 phút dành cho Gemini.'); break
             try:
                 b = hoan_thien(gemini_viet(khoa, ds, de, loi_truoc), ngay); loi = kiem(b, ds, may_viet=True)
             except urllib.error.HTTPError as e:
