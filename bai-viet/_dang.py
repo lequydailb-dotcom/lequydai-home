@@ -81,19 +81,36 @@ def goi(url, khoa, body=None):
     with urllib.request.urlopen(rq, timeout=120) as r: return json.loads(r.read().decode())
 
 
-def chon_mo_hinh(khoa):
-    if os.environ.get('GEMINI_MODEL'): return os.environ['GEMINI_MODEL']
+def ds_mo_hinh(khoa):
+    """Danh sách mô hình để thử lần lượt: bản flash mới nhất trước, rồi các bản cũ hơn, cuối cùng là tên chung."""
+    if os.environ.get('GEMINI_MODEL'): return [os.environ['GEMINI_MODEL'], 'gemini-flash-latest']
+    ung = []
     try:
         ds = goi('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', khoa).get('models', [])
-        ung = []
         for m in ds:
             ten = m.get('name', '').replace('models/', '')
             g = re.fullmatch(r'gemini-(\d+(?:\.\d+)?)-flash', ten)
             if g and 'generateContent' in m.get('supportedGenerationMethods', []): ung.append((float(g.group(1)), ten))
-        if ung: return max(ung)[1]
     except Exception as e:
         print('Không liệt kê được mô hình:', e)
-    return 'gemini-flash-latest'
+    return [t for _, t in sorted(ung, reverse=True)][:3] + ['gemini-flash-latest']
+
+
+def goi_gemini(khoa, body):
+    """Gọi Gemini; máy chủ bận (429, 500, 503) thì chờ rồi thử lại, vẫn bận thì đổi sang mô hình kế tiếp."""
+    import time
+    loi_cuoi = None
+    for mh in ds_mo_hinh(khoa):
+        for lan in range(3):
+            try:
+                kq = goi(f'https://generativelanguage.googleapis.com/v1beta/models/{mh}:generateContent', khoa, body)
+                print('Mô hình Gemini:', mh); return kq
+            except urllib.error.HTTPError as e:
+                loi_cuoi = e
+                if e.code in (429, 500, 503): print(f'{mh} đang bận (mã {e.code}), chờ rồi thử lại'); time.sleep(20 * (lan + 1)); continue
+                if e.code == 404: break
+                raise
+    raise loi_cuoi
 
 
 LUAT = open(f'{D}/CAU-LENH-GEMINI.md', encoding='utf-8').read() if os.path.exists(f'{D}/CAU-LENH-GEMINI.md') else ''
@@ -110,9 +127,7 @@ def gemini_viet(khoa, ds, de_bai, loi_truoc=''):
     prompt = (LUAT + '\n\n=== VIỆC HÔM NAY ===\n' + viec + '\n\n=== CÁC BÀI ĐÃ ĐĂNG (không viết trùng) ===\n' + cu +
               (('\n\n=== LẦN TRƯỚC BÀI BỊ TỪ CHỐI VÌ ===\n' + loi_truoc + '\nSửa đúng các lỗi này.') if loi_truoc else '') +
               '\n\nChỉ trả về MỘT đối tượng JSON đúng các trường đã nêu, không thêm chữ nào khác.')
-    mh = chon_mo_hinh(khoa); print('Mô hình Gemini:', mh)
-    kq = goi(f'https://generativelanguage.googleapis.com/v1beta/models/{mh}:generateContent', khoa,
-             {'contents': [{'parts': [{'text': prompt}]}], 'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.8}})
+    kq = goi_gemini(khoa, {'contents': [{'parts': [{'text': prompt}]}], 'generationConfig': {'responseMimeType': 'application/json', 'temperature': 0.8}})
     chu = ''.join(p.get('text', '') for p in kq['candidates'][0]['content']['parts'])
     chu = re.sub(r'^```(?:json)?|```$', '', chu.strip(), flags=re.M).strip()
     b = json.loads(chu)
