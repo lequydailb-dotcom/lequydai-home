@@ -1,8 +1,8 @@
 # CÁCH ĐĂNG BLOG TỪ 02/12/2026: MÁY TỰ ĐĂNG, KHÔNG CẦN CLAUDE
 
 Mỗi sáng 06:07 (giờ Việt Nam), GitHub tự chạy tệp `.github/workflows/blog.yml`, tệp này gọi `bai-viet/_dang.py`:
-1. Lấy bài viết sẵn đứng đầu trong `bai-viet/kho/` (mỗi bài một tệp .json).
-2. Hết kho và đã có khoá `GEMINI_API_KEY` (Settings > Secrets and variables > Actions): Gemini viết theo dòng đầu của `bai-viet/tieu-de.txt`; hết tiêu đề thì Gemini tự chọn chủ đề theo 5 chuyên mục. Luật viết nằm ở `bai-viet/CAU-LENH-GEMINI.md`.
+1. Đã có khoá `GEMINI_API_KEY` (Settings > Secrets and variables > Actions): Gemini viết trước, theo dòng đầu của `bai-viet/tieu-de.txt`; hết tiêu đề thì Gemini tự chọn chủ đề theo 5 chuyên mục. Luật viết nằm ở `bai-viet/CAU-LENH-GEMINI.md`.
+2. Chưa có khoá, hoặc hôm đó Gemini hỏng: máy lấy bài dự phòng đứng đầu trong `bai-viet/kho/` để blog không đứt ngày.
 3. Bài nào cũng qua bộ kiểm tra (độ dài, chuyên mục, cụm bị cấm, số liệu bịa) rồi mới đăng. Bài hỏng bị đổi đuôi `.loi`, lý do nằm ở tệp `.loi.txt` cạnh nó.
 4. Máy tự tạo ảnh bìa, trang bài, danh sách bài, sơ đồ trang rồi đẩy lên. Trang lên mạng sau vài phút.
 

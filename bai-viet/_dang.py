@@ -150,15 +150,9 @@ def main():
     if any(x['iso'] == ngay.isoformat() for x in ds) and not os.environ.get('EP'):
         print(f'Hôm nay {ngay} đã có bài, không đăng thêm.'); return 0
     bai = None; nguon = ''
-    for f in sorted(glob.glob(f'{KHO}/*.json')):
-        try: b = hoan_thien(json.load(open(f, encoding='utf-8')), ngay); loi = kiem(b, ds)
-        except Exception as e: b = None; loi = ['tệp không đọc được: ' + str(e)]
-        if loi:
-            open(f + '.loi.txt', 'w', encoding='utf-8').write('\n'.join(loi)); os.rename(f, f + '.loi')
-            print('Bỏ qua', os.path.basename(f), '·', '; '.join(loi)); continue
-        bai = b; nguon = 'kho: ' + os.path.basename(f); os.remove(f); break
     khoa = os.environ.get('GEMINI_API_KEY', '').strip()
-    if not bai and khoa:
+
+    def tu_gemini():
         de, vi_tri = de_bai_ke(); loi_truoc = ''
         for lan in range(4):
             try:
@@ -167,19 +161,36 @@ def main():
                 print('Gemini báo lỗi', e.code, e.read().decode()[:300]); loi = ['Gemini lỗi ' + str(e.code)]; b = None
             except Exception as e:
                 loi = ['Gemini trả về không đúng dạng: ' + str(e)[:200]]; b = None
-            if not loi: bai = b; nguon = 'Gemini' + (' · theo tiêu đề có sẵn' if de else ' · tự chọn chủ đề'); break
+            if not loi:
+                if de is not None: xoa_dong(vi_tri)
+                return b, 'Gemini' + (' · theo tiêu đề có sẵn' if de else ' · tự chọn chủ đề')
             print(f'Lần {lan + 1} chưa đạt:', '; '.join(loi)); loi_truoc = '\n'.join(loi)
-        if bai and de is not None: xoa_dong(vi_tri)
-        if not bai: print('Gemini viết 4 lần đều chưa đạt, hôm nay không đăng.'); return 1
+        return None, ''
+
+    def tu_kho():
+        for f in sorted(glob.glob(f'{KHO}/*.json')):
+            try: b = hoan_thien(json.load(open(f, encoding='utf-8')), ngay); loi = kiem(b, ds)
+            except Exception as e: b = None; loi = ['tệp không đọc được: ' + str(e)]
+            if loi:
+                open(f + '.loi.txt', 'w', encoding='utf-8').write('\n'.join(loi)); os.rename(f, f + '.loi')
+                print('Bỏ qua', os.path.basename(f), '·', '; '.join(loi)); continue
+            os.remove(f); return b, 'kho dự phòng: ' + os.path.basename(f)
+        return None, ''
+
+    # Từ 04-12-2026: có khoá Gemini thì Gemini viết trước; Gemini hỏng thì lấy bài dự phòng trong kho để blog không đứt ngày
+    if khoa:
+        bai, nguon = tu_gemini()
+        if not bai: print('Gemini chưa viết được bài đạt, chuyển sang bài dự phòng trong kho.')
+    if not bai: bai, nguon = tu_kho()
     if not bai:
-        print('Kho bài đã hết và chưa có khoá GEMINI_API_KEY. Không có bài để đăng.'); return 0
+        print('Không có bài để đăng: ' + ('Gemini hỏng và kho dự phòng đã hết.' if khoa else 'chưa có khoá GEMINI_API_KEY và kho dự phòng đã hết.')); return 1 if khoa else 0
     data['bai'].append(bai)
     json.dump(data, open(BAI_JSON, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     subprocess.check_call([sys.executable, f'{D}/_bia.py'], cwd=R)
     subprocess.check_call([sys.executable, f'{D}/_tao.py'], cwd=R)
     print(f'ĐÃ DỰNG BÀI: {bai["tieu_de"]} · https://lequydai.com/bai-viet/{bai["slug"]}/ · nguồn {nguon}')
     con = len(glob.glob(f'{KHO}/*.json'))
-    print(f'Kho còn {con} bài viết sẵn.' + ('' if con > 3 or khoa else ' SẮP HẾT: thêm bài vào kho hoặc thêm khoá Gemini.'))
+    print(f'Kho dự phòng còn {con} bài.' + ('' if con > 3 or khoa else ' SẮP HẾT: thêm bài vào kho hoặc thêm khoá Gemini.'))
     out = os.environ.get('GITHUB_OUTPUT')
     if out: open(out, 'a').write(f'slug={bai["slug"]}\nngay={bai["ngay"]}\n')
     return 0
