@@ -78,7 +78,7 @@ def hoan_thien(b, ngay):
 def goi(url, khoa, body=None):
     rq = urllib.request.Request(url, data=json.dumps(body).encode() if body else None,
                                 headers={'x-goog-api-key': khoa, 'Content-Type': 'application/json'})
-    with urllib.request.urlopen(rq, timeout=120) as r: return json.loads(r.read().decode())
+    with urllib.request.urlopen(rq, timeout=240) as r: return json.loads(r.read().decode())
 
 
 def ds_mo_hinh(khoa):
@@ -100,16 +100,19 @@ def goi_gemini(khoa, body):
     """Gọi Gemini; máy chủ bận (429, 500, 503) thì chờ rồi thử lại, vẫn bận thì đổi sang mô hình kế tiếp."""
     import time
     loi_cuoi = None
-    for mh in ds_mo_hinh(khoa):
-        for lan in range(3):
+    ds = ds_mo_hinh(khoa); print('Thử lần lượt:', ', '.join(ds))
+    for mh in ds:
+        for lan in range(2):
             try:
                 kq = goi(f'https://generativelanguage.googleapis.com/v1beta/models/{mh}:generateContent', khoa, body)
                 print('Mô hình Gemini:', mh); return kq
             except urllib.error.HTTPError as e:
                 loi_cuoi = e
-                if e.code in (429, 500, 503): print(f'{mh} đang bận (mã {e.code}), chờ rồi thử lại'); time.sleep(20 * (lan + 1)); continue
-                if e.code == 404: break
+                if e.code in (429, 500, 503): print(f'{mh} đang bận (mã {e.code}): ' + e.read().decode()[:160].replace(chr(10), ' ')); time.sleep(15); continue
+                if e.code in (400, 404): print(f'{mh} không dùng được (mã {e.code}): ' + e.read().decode()[:200]); break
                 raise
+            except Exception as e:   # quá giờ chờ hoặc đứt mạng: đổi sang mô hình kế tiếp
+                loi_cuoi = e; print(f'{mh} không trả lời ({type(e).__name__}), đổi mô hình'); break
     raise loi_cuoi
 
 
