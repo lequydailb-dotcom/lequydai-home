@@ -204,7 +204,12 @@ def main():
     # Từ 04-12-2026: có khoá Gemini thì Gemini viết trước; Gemini hỏng thì lấy bài dự phòng trong kho để blog không đứt ngày
     if khoa:
         bai, nguon = tu_gemini()
-        if not bai: print('Gemini chưa viết được bài đạt, chuyển sang bài dự phòng trong kho.')
+        if not bai:
+            gio = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).hour
+            if gio < 13 and not os.environ.get('NGAY'):
+                # Buổi sáng Gemini bận thì chưa dùng bài dự phòng vội: các lần chạy 09:20 và 13:20 sẽ thử Gemini lại
+                print('Gemini chưa viết được. Chưa dùng bài dự phòng, lần chạy sau trong ngày sẽ thử lại.'); return 0
+            print('Gemini chưa viết được bài đạt, chuyển sang bài dự phòng trong kho.')
     if not bai: bai, nguon = tu_kho()
     if not bai:
         print('Không có bài để đăng: ' + ('Gemini hỏng và kho dự phòng đã hết.' if khoa else 'chưa có khoá GEMINI_API_KEY và kho dự phòng đã hết.')); return 1 if khoa else 0
