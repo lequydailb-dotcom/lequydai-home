@@ -3,8 +3,13 @@
 name: Dang bai blog moi ngay
 on:
   schedule:
-    - cron: '7 23 * * *'   # 06:07 sáng giờ Việt Nam
-    - cron: '7 2 * * *'    # 09:07 sáng: chạy lại phòng khi lần đầu bị GitHub bỏ lỡ (đã có bài thì tự dừng)
+    # GitHub đôi khi bỏ lỡ lịch, nên hẹn nhiều lần trong ngày. Hôm nay đã có bài thì các lần sau tự dừng trong vài giây.
+    - cron: '7 23 * * *'    # 06:07 sáng giờ Việt Nam
+    - cron: '37 0 * * *'    # 07:37
+    - cron: '7 2 * * *'     # 09:07
+    - cron: '17 5 * * *'    # 12:17
+    - cron: '27 9 * * *'    # 16:27
+    - cron: '43 12 * * *'   # 19:43
   workflow_dispatch:
     inputs:
       ngay:
@@ -24,15 +29,32 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: Hom nay da co bai chua
+        id: xem
+        env:
+          NGAY: ${{ github.event.inputs.ngay }}
+          THU_GEMINI: ${{ github.event.inputs.thu_gemini }}
+        run: |
+          python3 - <<'PY'
+          import json, os, datetime
+          n = os.environ.get('NGAY') or (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)).date().isoformat()
+          co = any(b['iso'] == n for b in json.load(open('bai-viet/bai.json', encoding='utf-8'))['bai'])
+          lam = '1' if (os.environ.get('THU_GEMINI') or not co) else '0'
+          print('Ngay', n, '· da co bai:', co, '· can lam:', lam)
+          open(os.environ['GITHUB_OUTPUT'], 'a').write('lam=' + lam + '\n')
+          PY
       - uses: actions/setup-python@v5
+        if: steps.xem.outputs.lam == '1'
         with:
           python-version: '3.12'
       - name: Cai cong cu ve anh bia
+        if: steps.xem.outputs.lam == '1'
         run: |
           pip install playwright
           playwright install --with-deps chromium
       - name: Dang bai
         id: dang
+        if: steps.xem.outputs.lam == '1'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
@@ -40,7 +62,7 @@ jobs:
           THU_GEMINI: ${{ github.event.inputs.thu_gemini }}
         run: python3 bai-viet/_dang.py
       - name: Day len trang
-        if: always()
+        if: always() && steps.xem.outputs.lam == '1'
         run: |
           git config user.name "Blog tu dong"
           git config user.email "blog@lequydai.com"
