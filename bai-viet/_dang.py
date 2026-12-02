@@ -141,6 +141,12 @@ def xoa_dong(i):
 # ---------------- Chạy ----------------
 def main():
     ngay = hom_nay(); data = json.load(open(BAI_JSON, encoding='utf-8')); ds = data['bai']
+    if os.environ.get('THU_GEMINI'):   # chạy thử: Gemini viết một bài, máy kiểm tra, KHÔNG đăng
+        khoa = os.environ.get('GEMINI_API_KEY', '').strip()
+        if not khoa: print('CHƯA CÓ KHOÁ GEMINI_API_KEY trong Secrets.'); return 1
+        de, _ = de_bai_ke(); b = hoan_thien(gemini_viet(khoa, ds, de), ngay); loi = kiem(b, ds, may_viet=True)
+        print('THỬ GEMINI · tiêu đề:', b.get('tieu_de'), '· số chữ:', len(chu_tran(b.get('than', '')).split()))
+        print('KẾT QUẢ KIỂM TRA:', 'ĐẠT' if not loi else 'CHƯA ĐẠT · ' + '; '.join(loi)); return 0
     if any(x['iso'] == ngay.isoformat() for x in ds) and not os.environ.get('EP'):
         print(f'Hôm nay {ngay} đã có bài, không đăng thêm.'); return 0
     bai = None; nguon = ''

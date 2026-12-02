@@ -10,6 +10,9 @@ on:
       ngay:
         description: 'Ngày của bài (yyyy-mm-dd). Bỏ trống = hôm nay'
         required: false
+      thu_gemini:
+        description: 'Gõ 1 để chỉ thử Gemini viết, không đăng'
+        required: false
 permissions:
   contents: write
 concurrency:
@@ -34,6 +37,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           NGAY: ${{ github.event.inputs.ngay }}
+          THU_GEMINI: ${{ github.event.inputs.thu_gemini }}
         run: python3 bai-viet/_dang.py
       - name: Day len trang
         if: always()
