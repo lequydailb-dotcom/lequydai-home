@@ -1,14 +1,35 @@
-# DANH SÁCH TIÊU ĐỀ CHỜ VIẾT (dùng khi kho bài viết sẵn đã hết và đã có khoá Gemini)
-# Mỗi dòng một bài, dạng:  Chuyên mục | Tiêu đề | từ khoá
+# DANH SÁCH TIÊU ĐỀ CHỜ VIẾT cho Gemini (máy lấy dòng trên cùng, viết xong tự xoá dòng đó)
+# Mỗi dòng một bài, dạng:  Chuyên mục | Tiêu đề | từ khoá chính
 # Chuyên mục phải đúng một trong: Công cụ AI miễn phí · Chatbot Zalo chăm khách · Làm video bằng AI · Vận hành bằng Agent · Vibe Coding
-# Máy lấy dòng trên cùng, viết xong thì tự xoá dòng đó. Hết danh sách, Gemini tự chọn chủ đề theo 5 chuyên mục.
-Làm video bằng AI | Làm video giới thiệu sản phẩm bằng AI khi bạn ngại lên hình | làm video không cần lên hình
-Công cụ AI miễn phí | Ghi âm ý tưởng lúc đang bán hàng rồi biến thành bài đăng | ghi âm thành bài viết
-Làm video bằng AI | Viết lời thoại video 30 giây cho sản phẩm bằng ChatGPT hoặc Claude | viết lời thoại video bán hàng
-Vận hành bằng Agent | Một buổi sáng thứ Hai của người bán hàng có trợ lý AI | trợ lý AI cho người bán hàng
-Chatbot Zalo chăm khách | Khách hỏi giá rồi im lặng: ba tin nhắn nhắc khéo | khách hỏi giá rồi im lặng
-Vibe Coding | Tự làm trang đặt hàng đơn giản cho shop nhỏ khi không biết code | tự làm trang đặt hàng
-Làm video bằng AI | Năm lỗi thường gặp khi mới làm video bằng AI và cách tránh | lỗi làm video AI
-Công cụ AI miễn phí | Tóm tắt ảnh chụp màn hình tin nhắn khách thành việc cần làm | tóm tắt ảnh chụp màn hình
-Vận hành bằng Agent | Giao việc cho AI theo giờ: việc nào nên hẹn sáng, việc nào hẹn tối | hẹn giờ cho AI làm việc
-Chatbot Zalo chăm khách | Viết lời chào tự động trên Zalo sao cho khách muốn nhắn tiếp | lời chào tự động Zalo
+# Từ khoá chính = đúng cụm chữ khách của anh sẽ gõ lên Google. Tiêu đề phải chứa từ khoá đó.
+# Hết danh sách, Gemini tự chọn chủ đề và từ khoá theo 5 chuyên mục.
+Làm video bằng AI | Cách làm video bán hàng không cần lên hình bằng AI cho người mới | làm video không cần lên hình
+Chatbot Zalo chăm khách | Cách trả lời khách hỏi giá rồi im lặng: ba tin nhắn nhắc khéo | khách hỏi giá rồi im lặng
+Công cụ AI miễn phí | Cách dùng AI viết bài bán hàng cho người mới bắt đầu | dùng ai viết bài bán hàng
+Vận hành bằng Agent | Cách lên lịch đăng bài fanpage cả tuần trong một buổi | lên lịch đăng bài fanpage
+Vibe Coding | Cách tự làm trang đặt hàng cho shop nhỏ khi không biết code | tự làm trang đặt hàng
+Chatbot Zalo chăm khách | Mẫu tin nhắn chào khách trên Zalo để khách muốn nhắn tiếp | mẫu tin nhắn chào khách zalo
+Làm video bằng AI | Cách viết lời thoại video bán hàng 30 giây bằng AI | viết lời thoại video bán hàng
+Công cụ AI miễn phí | Cách biến ghi âm thành bài viết bán hàng bằng AI | biến ghi âm thành bài viết
+Vận hành bằng Agent | Trợ lý AI cho người bán hàng online làm được những việc gì | trợ lý ai cho người bán hàng
+Chatbot Zalo chăm khách | Cách soạn câu trả lời mẫu cho shop online để trả lời nhanh hơn | câu trả lời mẫu cho shop online
+Vibe Coding | Vibe coding là gì và người bán hàng dùng nó vào việc gì | vibe coding là gì
+Làm video bằng AI | Năm lỗi khi làm video bằng AI và cách tránh cho người mới | lỗi khi làm video bằng ai
+Công cụ AI miễn phí | Công cụ AI miễn phí cho người bán hàng online nên dùng trước | công cụ ai miễn phí cho người bán hàng
+Chatbot Zalo chăm khách | Cách trả lời khách chê đắt mà không phải giảm giá | trả lời khách chê đắt
+Vận hành bằng Agent | Cách giao việc cho AI để không phải sửa lại nhiều lần | cách giao việc cho ai
+Vibe Coding | Cách tự làm trang web bán hàng một trang bằng AI | tự làm trang web bán hàng
+Làm video bằng AI | Cách làm video giới thiệu sản phẩm từ ảnh chụp bằng AI | làm video từ ảnh sản phẩm
+Công cụ AI miễn phí | Cách viết mô tả sản phẩm bằng AI để khách đọc là muốn mua | viết mô tả sản phẩm bằng ai
+Chatbot Zalo chăm khách | Cách chăm sóc khách cũ qua Zalo để khách quay lại mua | chăm sóc khách cũ qua zalo
+Vận hành bằng Agent | Cách quản lý nhiều fanpage một mình mà không sót tin nhắn | quản lý nhiều fanpage một mình
+Vibe Coding | Cách tự làm chatbot trả lời khách khi không biết lập trình | tự làm chatbot trả lời khách
+Làm video bằng AI | Cách chọn giọng đọc AI tiếng Việt cho video bán hàng | giọng đọc ai tiếng việt
+Công cụ AI miễn phí | Cách viết tiêu đề bài đăng bằng AI để nhiều người dừng lại đọc | viết tiêu đề bài đăng bằng ai
+Chatbot Zalo chăm khách | Tin nhắn tự động trên Zalo: nên bật cho những câu hỏi nào | tin nhắn tự động trên zalo
+Vận hành bằng Agent | Cách ghi chép đơn hàng và khách hàng bằng Google Sheets và AI | ghi chép đơn hàng bằng google sheets
+Vibe Coding | Cách nhờ AI sửa lỗi khi trang web tự làm bị hỏng | nhờ ai sửa lỗi trang web
+Làm video bằng AI | Cách lên ý tưởng video bán hàng cả tuần bằng AI | ý tưởng video bán hàng
+Công cụ AI miễn phí | Cách trả lời bình luận fanpage bằng AI nhanh mà vẫn giống người | trả lời bình luận fanpage bằng ai
+Chatbot Zalo chăm khách | Cách nhắc khách chưa chuyển khoản mà không làm khách khó chịu | nhắc khách chuyển khoản
+Vận hành bằng Agent | Việc gì nên giao cho AI và việc gì người bán hàng nên tự làm | việc nên giao cho ai

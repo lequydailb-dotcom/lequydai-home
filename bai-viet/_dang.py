@@ -56,11 +56,24 @@ def kiem(b, ds, may_viet=False):
     if not 250 <= so_chu <= 750: loi.append(f'thân bài {so_chu} chữ, cần 250 đến 750')
     for p in re.findall(r'<p[^>]*>(.*?)</p>', than, re.S):
         if len(chu_tran(p).split()) > 150: loi.append('có đoạn dài quá 150 chữ'); break
-    ca = (t + ' ' + b['mo_ta'] + ' ' + b['tra_loi'] + ' ' + chu).lower()
+    hd = b.get('hoi_dap') or []
+    if hd and (not isinstance(hd, list) or any(not isinstance(x, dict) or not x.get('hoi') or not x.get('dap') for x in hd)): loi.append('hoi_dap phải là danh sách các mục có hoi và dap'); hd = []
+    ca = (t + ' ' + b['mo_ta'] + ' ' + b['tra_loi'] + ' ' + chu + ' ' + ' '.join(x['hoi'] + ' ' + x['dap'] for x in hd)).lower()
     for c in CAM:
         if c in ca: loi.append(f'có cụm bị cấm: "{c}"')
     if 'chatgpt' in ca and 'claude' not in ca: loi.append('nhắc ChatGPT thì phải ghi "ChatGPT hoặc Claude"')
     if may_viet:
+        # Chuẩn tìm kiếm: bài máy viết phải có từ khoá chính đặt đúng chỗ và có mục hỏi đáp
+        tk = [w for w in re.split(r'\s+', str(b.get('tu_khoa', '')).lower().strip()) if w]
+        if not 2 <= len(tk) <= 7: loi.append('thiếu tu_khoa (từ khoá chính, 2 đến 7 chữ)')
+        else:
+            co = lambda van: all(w in van.lower() for w in tk)
+            if not co(t): loi.append('tiêu đề chưa chứa đủ các chữ của từ khoá chính')
+            if not co(b['mo_ta']): loi.append('mô tả chưa chứa đủ các chữ của từ khoá chính')
+            if not co(b['tra_loi'] + ' ' + ' '.join(chu.split()[:150])): loi.append('150 chữ đầu bài chưa chứa đủ các chữ của từ khoá chính')
+        if not 3 <= len(hd) <= 5: loi.append('cần 3 đến 5 câu hỏi đáp trong hoi_dap')
+        elif any(not x['hoi'].strip().endswith('?') or not 12 <= len(x['dap'].split()) <= 80 for x in hd): loi.append('mỗi câu hỏi phải kết thúc bằng dấu hỏi, mỗi câu trả lời 12 đến 80 chữ')
+        if len(re.findall(r'href\s*=', than)) > 3: loi.append('thân bài có quá 3 đường dẫn')
         if re.search(r'\d+\s*%', ca): loi.append('có số phần trăm (dễ là số bịa)')
         if re.search(r'\d{1,3}([.,]\d{3})+\s*(đ|đồng|vnd)|\d+\s*(triệu|tỷ|nghìn đồng)', ca): loi.append('có số tiền (giá thay đổi, không ghi trong bài)')
         if re.search(r'theo (một )?(nghiên cứu|khảo sát|thống kê)', ca): loi.append('dẫn nghiên cứu/khảo sát không có nguồn')
@@ -68,7 +81,7 @@ def kiem(b, ds, may_viet=False):
 
 
 def hoan_thien(b, ngay):
-    b = {k: b[k] for k in ['slug', 'cd', 'tieu_de', 'bia', 'mo_ta', 'tra_loi', 'than', 'o'] if k in b}
+    b = {k: b[k] for k in ['slug', 'cd', 'tieu_de', 'bia', 'mo_ta', 'tra_loi', 'than', 'o', 'tu_khoa', 'hoi_dap'] if k in b}
     b['phut'] = max(2, round(len(chu_tran(b.get('than', '')).split()) / 220))
     b['ngay'] = ngay.strftime('%d/%m/%Y'); b['iso'] = ngay.isoformat()
     return b
