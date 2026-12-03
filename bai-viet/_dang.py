@@ -173,6 +173,42 @@ def xoa_dong(i):
     open(TIEU_DE, 'w', encoding='utf-8').write('\n'.join(dong))
 
 
+def viet_lai(ngay, data):
+    """Gemini viết lại đầy đủ bài của một ngày đã đăng, giữ nguyên đường dẫn (04-12-2026)."""
+    import time
+    ds = data['bai']; cu = next((x for x in ds if x['iso'] == ngay.isoformat()), None)
+    if not cu: print(f'Ngày {ngay} chưa có bài để viết lại.'); return 1
+    khoa = os.environ.get('GEMINI_API_KEY', '').strip()
+    if not khoa: print('CHƯA CÓ KHOÁ GEMINI_API_KEY trong Secrets.'); return 1
+    khac = [x for x in ds if x is not cu]
+    de = {'cd': cu['cd'], 'tieu_de': cu['tieu_de'], 'tu_khoa': cu.get('tu_khoa', '')}
+    loi_truoc = ''; HAN_GEMINI[0] = time.time() + 600
+    for lan in range(5):
+        if time.time() > HAN_GEMINI[0]: print('Hết thời gian chờ Gemini.'); break
+        try:
+            b = hoan_thien(gemini_viet(khoa, khac, de, loi_truoc), ngay)
+            b['slug'] = cu['slug']
+            if cu.get('anh'): b['anh'] = cu['anh']
+            loi = [l for l in kiem(b, khac, may_viet=True) if l != 'slug đã có bài']
+        except urllib.error.HTTPError as e:
+            print('Gemini báo lỗi', e.code, e.read().decode()[:300]); loi = ['Gemini lỗi ' + str(e.code)]; b = None
+        except Exception as e:
+            loi = ['Gemini trả về không đúng dạng: ' + str(e)[:200]]; b = None
+        if not loi:
+            data['bai'][ds.index(cu)] = b
+            json.dump(data, open(BAI_JSON, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            bia = f"{D}/anh/{b['slug']}.jpg"
+            if os.path.exists(bia): os.remove(bia)
+            subprocess.check_call([sys.executable, f'{D}/_bia.py'], cwd=R)
+            subprocess.check_call([sys.executable, f'{D}/_tao.py'], cwd=R)
+            print(f"ĐÃ VIẾT LẠI: {b['tieu_de']} · {len(chu_tran(b['than']).split())} chữ · https://lequydai.com/bai-viet/{b['slug']}/")
+            out = os.environ.get('GITHUB_OUTPUT')
+            if out: open(out, 'a').write(f"slug={b['slug']}\nngay={b['ngay']}\n")
+            return 0
+        print(f'Lần {lan + 1} chưa đạt:', '; '.join(loi)); loi_truoc = '\n'.join(loi)
+    print('Gemini chưa viết lại được, bài cũ giữ nguyên.'); return 1
+
+
 # ---------------- Chạy ----------------
 def main():
     ngay = hom_nay(); data = json.load(open(BAI_JSON, encoding='utf-8')); ds = data['bai']
@@ -182,6 +218,7 @@ def main():
         de, _ = de_bai_ke(); b = hoan_thien(gemini_viet(khoa, ds, de), ngay); loi = kiem(b, ds, may_viet=True)
         print('THỬ GEMINI · tiêu đề:', b.get('tieu_de'), '· số chữ:', len(chu_tran(b.get('than', '')).split()))
         print('KẾT QUẢ KIỂM TRA:', 'ĐẠT' if not loi else 'CHƯA ĐẠT · ' + '; '.join(loi)); return 0
+    if os.environ.get('VIET_LAI'): return viet_lai(ngay, data)
     if any(x['iso'] == ngay.isoformat() for x in ds) and not os.environ.get('EP'):
         print(f'Hôm nay {ngay} đã có bài, không đăng thêm.'); return 0
     bai = None; nguon = ''
