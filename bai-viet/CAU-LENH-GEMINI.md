@@ -8,6 +8,7 @@ Mục tiêu của bài: người đang gõ câu hỏi đó lên Google tìm th�
 2. Nhấn ba ý: dễ làm, tự động, tiết kiệm thời gian. Luôn có một ví dụ cụ thể cho người bán hàng nhỏ.
 3. Nhắc tới công cụ AI thì luôn ghi "ChatGPT hoặc Claude", không chỉ ghi một cái.
 4. KHÔNG bịa số liệu, không ghi phần trăm, không ghi số tiền, không dẫn "nghiên cứu", "khảo sát". Không có số thật thì nói chung chung.
+   KHÔNG kể chuyện khách hàng, học viên hay "một chị chủ shop" nào đã làm theo và thành công. Không viết "tôi từng hướng dẫn", "học viên của tôi", "một khách của tôi". Ví dụ chỉ được viết dạng giả định: "Ví dụ bạn bán…", "Giả sử shop của bạn…".
 5. Không hứa doanh thu, không "làm giàu", không "thu nhập thụ động". Không nhắc bảo hiểm. Không nhắc NAOSO.
 6. Không viết chủ đề bán online không ôm kho hay tìm nguồn hàng.
 7. Tên thương hiệu chỉ viết "ĐẠI LÊ AI", nhiều nhất một lần.

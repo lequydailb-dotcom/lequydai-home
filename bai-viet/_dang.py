@@ -15,7 +15,8 @@ O_HOP = {'Công cụ AI miễn phí': ['congcu', 'chu'], 'Chatbot Zalo chăm kh�
 O_DUOC = ['congcu', 'donmay', 'chu', 'zaloai', 'vanhanh', 'video', 'vibe']
 THE_DUOC = {'p', 'h2', 'h3', 'ul', 'ol', 'li', 'b', 'strong', 'em', 'a', 'br'}
 CAM = ['thầy đại', 'thu nhập thụ động', 'làm giàu', 'bảo hiểm', 'naoso', 'bình luận bên dưới', 'bình luận phía dưới',
-       'ôm kho', 'cam kết doanh thu', 'đại lê - đại lê', 'daile.ai', 'là một ai', 'mô hình ngôn ngữ']
+       'ôm kho', 'cam kết doanh thu', 'đại lê - đại lê', 'daile.ai', 'là một ai', 'mô hình ngôn ngữ',
+       'tôi từng hướng dẫn', 'học viên của tôi', 'khách của tôi', 'một chị chủ shop', 'một anh chủ shop', 'mình từng hướng dẫn']
 
 
 def hom_nay():
