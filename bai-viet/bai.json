@@ -445,16 +445,35 @@
   {
    "slug": "tu-dung-tro-ly-cham-khach-khong-biet-code",
    "cd": "Vibe Coding",
-   "tieu_de": "Tự dựng trợ lý chăm khách bằng AI khi không biết code: lộ trình từng bước",
-   "bia": "Không biết code?|Vẫn tự dựng được|trợ lý chăm khách",
-   "mo_ta": "Lộ trình tự làm trợ lý chăm khách bằng AI cho người không biết code: gom câu hỏi, viết bộ trả lời, dựng bản nháp, thử rồi mới chạy thật.",
-   "tra_loi": "Được, nếu bạn đi từng bước nhỏ: gom câu hỏi khách hay hỏi, viết bộ câu trả lời chuẩn, nhờ ChatGPT hoặc Claude dựng bản nháp, thử với chính mình rồi mới cho gặp khách.",
-   "than": "<p>Bạn bán hàng một mình, tối nào cũng ngồi trả lời những câu giống nhau: còn hàng không, giá bao nhiêu, ship mấy ngày. Bạn muốn có trợ lý trả lời giúp nhưng nghĩ rằng phải biết lập trình.</p><p>Không cần. Việc khó nhất không phải là viết mã, mà là biết rõ khách hay hỏi gì và bạn muốn trả lời thế nào. Phần đó chỉ bạn làm được.</p><h2>Bước 1: gom câu hỏi thật của khách</h2><p>Mở tin nhắn một tuần gần nhất, chép ra những câu khách hỏi nhiều. Thường chỉ quanh quẩn mười đến hai mươi câu.</p><h2>Bước 2: viết câu trả lời chuẩn của bạn</h2><p>Mỗi câu hỏi một câu trả lời, đúng giọng bạn vẫn nói với khách. Ghi rõ luôn những việc trợ lý không được tự quyết như giảm giá, đổi trả.</p><h2>Bước 3: nhờ ChatGPT hoặc Claude dựng bản nháp</h2><p>Bạn dán bộ câu hỏi và câu trả lời vào, nói rõ: \"Hãy đóng vai trợ lý của shop tôi, chỉ trả lời theo tài liệu này, câu nào không có thì nói để chủ shop trả lời sau.\" Vậy là bạn đã có bản nháp đầu tiên.</p><h2>Bước 4: tự đóng vai khách để thử</h2><p>Hỏi những câu khó, câu lạc đề, câu mặc cả. Chỗ nào trợ lý trả lời sai thì bổ sung vào tài liệu. Thử vài vòng là thấy nó chắc dần.</p><h2>Bước 5: cho chạy ở chế độ nháp</h2><p>Trợ lý soạn, bạn đọc rồi mới gửi. Khi thấy nó soạn đúng đều, bạn mới giao thêm việc.</p><p>Ví dụ một shop bán đồ handmade: tuần đầu chỉ giao trợ lý trả lời câu hỏi về giá và thời gian làm hàng. Hai loại câu đó đã chiếm phần lớn tin nhắn mỗi ngày.</p><h2>Muốn đi xa hơn</h2><p>Khi đã quen, bạn có thể tự làm bot gắn vào Zalo hay Facebook, mỗi ngày một bước nhỏ, vẫn không cần biết code từ trước.</p><p>Bạn đang kẹt ở bước nào? Nhắn tôi qua Zalo 0972 782 782, hoặc vào nhóm Zalo để hỏi thêm.</p>",
+   "tieu_de": "Cách tự dựng trợ lý chăm khách bằng AI khi không biết code",
+   "bia": "Không cần biết code|Tự dựng trợ lý AI|Làm xong trong ngày",
+   "mo_ta": "Hướng dẫn cách tự dựng trợ lý chăm khách bằng AI từng bước đơn giản cho người bán hàng online, không cần biết code hay kỹ thuật.",
+   "tra_loi": "Để tự dựng trợ lý chăm khách bằng AI mà không cần biết code, bạn chỉ cần gom các câu hỏi thường gặp rồi nhờ ChatGPT hoặc Claude viết kịch bản trả lời. Sau đó, bạn dán nội dung này vào công cụ gửi tin nhắn tự động để chạy thử. Cách làm này giúp shop phản hồi tin nhắn của khách 24/7 mà không tốn nhiều thời gian.",
+   "than": "<p>Bạn đang bán thời trang online một mình, mỗi ngày phải nhận hàng chục tin nhắn hỏi cùng một nội dung như bảng quy đổi size, phí giao hàng hay sản phẩm còn màu nào không. Cách làm cũ khiến bạn mất cả buổi tối dán từng câu trả lời, vừa mệt mỏi lại vừa dễ sót tin nhắn. Cách mới giúp bạn tự động hóa toàn bộ công việc này, phản hồi khách tức thì kể cả khi bạn đang bận bế con hay đi ngủ.</p><h2>Vì sao người bán hàng nên tự dựng trợ lý chăm khách?</h2><p>Trước đây, muốn có một công cụ tự động trả lời tin nhắn, bạn phải thuê người viết lập trình với chi phí cao. Bây giờ, với cách làm mới, người không rành kỹ thuật hoàn toàn có thể <b>tự dựng trợ lý chăm khách</b> bằng cách nói chuyện bằng tiếng Việt với AI. Việc này rất dễ làm, giúp bạn tự động hóa khâu tư vấn và tiết kiệm thời gian đáng kể mỗi ngày.</p><p>Tôi từng hướng dẫn một chị chủ shop bán mỹ phẩm tự cài đặt thành công chỉ sau một buổi chiều. Bạn có thể tham khảo thêm <a href=\"/bai-viet/chu-de/vibe-coding/\">các bài về tự làm công cụ không cần biết code</a> để hiểu rõ hơn về hướng đi này.</p><h2>Bước 1: Chuẩn bị nội dung câu hỏi và câu trả lời mẫu</h2><p>Đầu tiên, bạn gom tất cả những câu hỏi khách hay hỏi nhất vào một bản ghi chú. Ví dụ: cách chọn size áo theo chiều cao cân nặng, chính sách đổi trả hàng, địa chỉ cửa hàng và phí ship các tỉnh. Việc chuẩn bị càng chi tiết thì trợ lý của bạn trả lời càng chính xác.</p><h2>Bước 2: Dùng ChatGPT hoặc Claude để viết kịch bản chăm khách</h2><p>Sau khi có danh sách câu hỏi, bạn đưa dữ liệu này cho <b>ChatGPT hoặc Claude</b>. Bạn chỉ cần gõ yêu cầu bằng tiếng Việt tự nhiên: \"Hãy đóng vai nhân viên bán hàng thân thiện, dựa vào thông tin dưới đây để trả lời câu hỏi của khách hàng\". AI sẽ giúp bạn sắp xếp lại lời văn cho mượt mà, đúng giọng điệu của shop.</p><h2>Bước 3: Đưa kịch bản vào công cụ và chạy thử</h2><p>Tiếp theo, bạn dán kịch bản đã hoàn thiện vào công cụ gửi tin nhắn tự động. Hãy dùng một tài khoản phụ để nhắn tin thử nghiệm như một người mua hàng thực tế. Nếu thấy trợ lý trả lời chưa đúng ý, bạn chỉ cần sửa lại hướng dẫn bằng tiếng Việt mà không phải chạm vào dòng mã nào.</p><h2>Lưu ý quan trọng khi bắt đầu tự dựng trợ lý chăm khách</h2><p>Khi mới bắt đầu, bạn nên cho trợ lý xử lý những câu hỏi đơn giản trước. Với các tình huống phức tạp như khách khiếu nại hay hỏi về đơn hàng riêng, bạn vẫn nên tự mình xử lý. Tại ĐẠI LÊ AI, tôi luôn khuyên bạn nên đi từng bước nhỏ để kiểm soát tốt chất lượng chăm sóc khách hàng.</p><p>Nếu bạn muốn học cách làm từng bước chi tiết và thao tác trực tiếp, hãy tham gia <a href=\"https://hoc.lequydai.com/ba-ngay/dang-ky/\">khoá học thử 3 ngày miễn phí</a>. Nếu cần hỗ trợ thêm, bạn có thể nhắn Zalo 0972 782 782 hoặc vào nhóm Zalo để cùng trao đổi nhé.</p>",
    "o": [
     "vibe",
     "vanhanh"
    ],
-   "phut": 2,
+   "tu_khoa": "tự dựng trợ lý chăm khách",
+   "hoi_dap": [
+    {
+     "hoi": "Tự dựng trợ lý chăm khách có khó không khi không biết code?",
+     "dap": "Không khó. Bạn chỉ cần biết viết tiếng Việt rõ ràng để mô tả công việc cho AI. Các công cụ hiện nay đều hỗ trợ giao diện nhập văn bản hoặc kéo thả rất đơn giản."
+    },
+    {
+     "hoi": "Dùng ChatGPT hoặc Claude để hỗ trợ dựng trợ lý có tốn phí không?",
+     "dap": "Cả hai công cụ này đều có bản miễn phí đủ dùng cho nhu cầu tạo kịch bản chăm sóc khách hàng cơ bản của shop nhỏ."
+    },
+    {
+     "hoi": "Trợ lý AI có tự trả lời sai thông tin sản phẩm không?",
+     "dap": "Trợ lý chỉ trả lời dựa trên những thông tin bạn cung cấp. Nếu bạn chuẩn bị dữ liệu đầu vào chính xác và chạy thử kỹ càng, trợ lý sẽ phản hồi rất chuẩn."
+    },
+    {
+     "hoi": "Mất bao lâu để tự dựng xong một trợ lý chăm khách đơn giản?",
+     "dap": "Nếu bạn đã chuẩn bị sẵn các câu hỏi và câu trả lời mẫu, việc thiết lập và chạy thử chỉ mất khoảng một đến hai giờ."
+    }
+   ],
+   "phut": 3,
    "ngay": "04/12/2026",
    "iso": "2026-12-04",
    "anh": "blog/anh-02.jpg"
