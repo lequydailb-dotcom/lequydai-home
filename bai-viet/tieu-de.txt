@@ -3,21 +3,37 @@
 # Chuyên mục phải đúng một trong: Công cụ AI miễn phí · Chatbot Zalo chăm khách · Làm video bằng AI · Vận hành bằng Agent · Vibe Coding
 # Từ khoá chính = đúng cụm chữ khách của anh sẽ gõ lên Google. Tiêu đề phải chứa từ khoá đó.
 # Hết danh sách, Gemini tự chọn chủ đề và từ khoá theo 5 chuyên mục.
+Làm video bằng AI | Cách tạo video AI bán hàng cho shop online, người mới cũng làm được | tạo video AI bán hàng
 Làm video bằng AI | Cách làm video bán hàng không cần lên hình bằng AI cho người mới | làm video không cần lên hình
+Chatbot Zalo chăm khách | Cách làm chatbot Zalo trả lời khách tự động không cần code | chatbot Zalo trả lời khách tự động
 Chatbot Zalo chăm khách | Cách trả lời khách hỏi giá rồi im lặng: ba tin nhắn nhắc khéo | khách hỏi giá rồi im lặng
+Làm video bằng AI | Giọng đọc AI tiếng Việt cho video bán hàng: chọn giọng nào cho hợp | giọng đọc AI tiếng Việt cho video bán hàng
 Công cụ AI miễn phí | Cách dùng AI viết bài bán hàng cho người mới bắt đầu | dùng ai viết bài bán hàng
+Vận hành bằng Agent | AI agent là gì và người bán hàng online dùng vào việc gì | AI agent là gì
 Vận hành bằng Agent | Cách lên lịch đăng bài fanpage cả tuần trong một buổi | lên lịch đăng bài fanpage
+Làm video bằng AI | Cách làm video AI không cần lộ mặt để bán hàng mỗi ngày | làm video AI không cần lộ mặt
 Vibe Coding | Cách tự làm trang đặt hàng cho shop nhỏ khi không biết code | tự làm trang đặt hàng
+Công cụ AI miễn phí | Câu lệnh ChatGPT cho người bán hàng online: 10 mẫu dùng ngay | câu lệnh ChatGPT cho người bán hàng
 Chatbot Zalo chăm khách | Mẫu tin nhắn chào khách trên Zalo để khách muốn nhắn tiếp | mẫu tin nhắn chào khách zalo
+Chatbot Zalo chăm khách | Cách tự động trả lời tin nhắn Facebook cho shop online | tự động trả lời tin nhắn Facebook
 Làm video bằng AI | Cách viết lời thoại video bán hàng 30 giây bằng AI | viết lời thoại video bán hàng
+Công cụ AI miễn phí | Cách chuyển văn bản thành giọng nói tiếng Việt tự nhiên bằng AI | chuyển văn bản thành giọng nói
 Công cụ AI miễn phí | Cách biến ghi âm thành bài viết bán hàng bằng AI | biến ghi âm thành bài viết
+Vận hành bằng Agent | Cách tự động hoá việc bán hàng online bằng AI khi làm một mình | tự động hoá bán hàng bằng AI
 Vận hành bằng Agent | Trợ lý AI cho người bán hàng online làm được những việc gì | trợ lý ai cho người bán hàng
+Làm video bằng AI | Cách tạo video TikTok bán hàng bằng AI cho người mới | tạo video TikTok bằng AI
 Chatbot Zalo chăm khách | Cách soạn câu trả lời mẫu cho shop online để trả lời nhanh hơn | câu trả lời mẫu cho shop online
+Công cụ AI miễn phí | Khoá học AI cho người mới bắt đầu: nên học gì trước | khoá học AI cho người mới bắt đầu
 Vibe Coding | Vibe coding là gì và người bán hàng dùng nó vào việc gì | vibe coding là gì
+Làm video bằng AI | Cách tạo video AI từ ảnh sản phẩm cho người bán hàng online | tạo video AI từ ảnh
 Làm video bằng AI | Năm lỗi khi làm video bằng AI và cách tránh cho người mới | lỗi khi làm video bằng ai
+Công cụ AI miễn phí | Cách dùng ChatGPT hoặc Claude viết content bán hàng mỗi ngày | AI viết content bán hàng
 Công cụ AI miễn phí | Công cụ AI miễn phí cho người bán hàng online nên dùng trước | công cụ ai miễn phí cho người bán hàng
+Vận hành bằng Agent | Ứng dụng AI trong kinh doanh online: những việc làm được ngay | ứng dụng AI trong kinh doanh online
 Chatbot Zalo chăm khách | Cách trả lời khách chê đắt mà không phải giảm giá | trả lời khách chê đắt
+Làm video bằng AI | Cách tạo video AI nói tiếng Việt khi không rành công nghệ | tạo video AI nói tiếng Việt
 Vận hành bằng Agent | Cách giao việc cho AI để không phải sửa lại nhiều lần | cách giao việc cho ai
+Công cụ AI miễn phí | Cách kiếm tiền online bằng AI cho người bán hàng nhỏ, làm thật từng bước | kiếm tiền online bằng AI
 Vibe Coding | Cách tự làm trang web bán hàng một trang bằng AI | tự làm trang web bán hàng
 Làm video bằng AI | Cách làm video giới thiệu sản phẩm từ ảnh chụp bằng AI | làm video từ ảnh sản phẩm
 Công cụ AI miễn phí | Cách viết mô tả sản phẩm bằng AI để khách đọc là muốn mua | viết mô tả sản phẩm bằng ai
