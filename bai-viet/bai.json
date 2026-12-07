@@ -573,6 +573,38 @@
    "ngay": "07/12/2026",
    "iso": "2026-12-07",
    "anh": "blog/anh-05.jpg"
+  },
+  {
+   "slug": "cach-nhan-khach-hoi-gia-roi-im-lang",
+   "cd": "Chatbot Zalo chăm khách",
+   "tieu_de": "Cách xử lý khách hỏi giá rồi im lặng bằng 3 tin nhắn nhắc khéo",
+   "bia": "Khách hỏi giá|RỒI IM LẶNG|3 tin nhắn nhắc khéo",
+   "mo_ta": "Hướng dẫn cách nhắn lại khi khách hỏi giá rồi im lặng với 3 mẫu tin nhắn khéo léo, dễ làm, tự động hóa giúp bạn tiết kiệm thời gian mỗi ngày.",
+   "tra_loi": "Khi khách hỏi giá rồi im lặng, bạn không nên hối thúc hay chào mời dồn dập. Cách tốt nhất là gửi 3 tin nhắn nhắc khéo chia làm 3 nhịp: hỏi thăm nhu cầu, gửi thêm giá trị và đưa ra ưu đãi ngắn hạn. Việc cài đặt các kịch bản này tự động sẽ giúp bạn tiết kiệm thời gian và giữ chân người mua hiệu quả.",
+   "than": "<p>Bạn đang bán hàng online một mình và thường xuyên gặp cảnh trả lời báo giá xong thì người mua lặn mất tút. Cách làm cũ là bạn phải tự nhớ từng người, gõ từng câu đuổi theo vừa mất công vừa dễ làm người khác khó chịu. Cách làm mới là chuẩn bị sẵn kịch bản nhắc khéo để hệ thống tự gửi, vừa lịch sự lại vừa nhàn thân.</p><h2>Vì sao khách hỏi giá rồi im lặng?</h2><p>Có nhiều lý do khiến người mua dừng nhắn tin: họ đang bận việc, muốn cân nhắc thêm hoặc chưa thấy đủ lý do để mua ngay. Nếu bạn hối thúc liên tục, người mua sẽ thấy bị phiền. Ngược lại, nếu bạn bỏ qua luôn thì sẽ bỏ lỡ những đơn hàng tiềm năng.</p><p>Nhờ sự hỗ trợ của các công cụ AI như <b>ChatGPT hoặc Claude</b>, bạn có thể dễ dàng viết ra những câu từ tinh tế để gợi mở lại cuộc trò chuyện. Bạn cũng có thể xem thêm <a href=\"/bai-viet/chu-de/chatbot-zalo-cham-khach/\">các bài về chatbot Zalo chăm khách</a> để hiểu rõ hơn cách thiết lập.</p><h2>3 tin nhắn nhắc khéo khi khách hỏi giá rồi im lặng</h2><p>Dưới đây là chuỗi 3 tin nhắn đơn giản, dễ làm mà bạn có thể áp dụng ngay cho shop của mình:</p><ul><li><b>Tin nhắn 1 (Sau vài tiếng):</b> Hỏi thăm nhẹ nhàng về nhu cầu. Ví dụ bạn bán váy thời trang, hãy nhắn: \"Dạ chị ơi, chị đang tìm mẫu này để đi tiệc hay đi làm ạ, để em tư vấn màu hợp nhất cho mình nhé?\"</li><li><b>Tin nhắn 2 (Hôm sau):</b> Gửi thêm thông tin hữu ích hoặc hình ảnh thực tế. Ví dụ: \"Dạ em gửi chị bảng quy đổi size chuẩn và video quay cận chất vải để chị dễ xem nhé.\"</li><li><b>Tin nhắn 3 (Sau 2 ngày):</b> Đưa ra một ưu đãi nhỏ có thời hạn ngắn để tạo động lực cho họ quyết định.</li></ul><h2>Tự động hóa kịch bản giúp bạn tiết kiệm thời gian</h2><p>Thay vì ngồi nhắn tay từng người, bạn hoàn toàn có thể thiết lập để máy tự động gửi theo đúng lịch trình. Việc tự động hóa này giúp quy trình bán hàng của bạn diễn ra mượt mà, không lo bỏ sót người mua.</p><p>Nhờ đó, bạn sẽ tiết kiệm thời gian chăm sóc mỗi ngày để tập trung vào việc đóng gói hàng hoặc nhập mẫu mới. Nếu muốn tự tay làm kịch bản tự động này, bạn có thể đăng ký <a href=\"https://hoc.lequydai.com/ba-ngay/dang-ky/\">khoá học thử 3 ngày miễn phí</a> tại ĐẠI LÊ AI để được hướng dẫn chi tiết.</p><h2>Một số lưu ý quan trọng khi nhắn lại cho khách</h2><p>Để tin nhắn nhắc khéo đạt kết quả tốt mà không gây khó chịu, bạn nên giữ vài nguyên tắc nhỏ:</p><ul><li>Giữ giọng văn tự nhiên, thân thiện như đang trò chuyện trực tiếp.</li><li>Không gửi quá 3 tin nhắn nếu người nhận tiếp tục im lặng.</li><li>Tùy chỉnh câu từ cho phù hợp với từng nhóm sản phẩm bạn bán.</li></ul><p>Nếu bạn muốn trao đổi thêm về kịch bản nhắn tin hoặc cần hỗ trợ, hãy nhắn cho tôi qua Zalo 0972 782 782 hoặc tham gia nhóm Zalo để cùng học hỏi nhé.</p>",
+   "o": [
+    "zaloai",
+    "vanhanh"
+   ],
+   "tu_khoa": "khách hỏi giá rồi im lặng",
+   "hoi_dap": [
+    {
+     "hoi": "Có nên nhắn lại ngay khi khách hỏi giá rồi im lặng không?",
+     "dap": "Bạn không nên nhắn lại ngay lập tức vì dễ khiến người mua cảm thấy bị hối thúc. Hãy chờ khoảng vài tiếng hoặc sang ngày hôm sau rồi gửi một lời hỏi thăm nhẹ nhàng."
+    },
+    {
+     "hoi": "Nên nhắn nhắc khéo bao nhiêu lần là vừa đủ?",
+     "dap": "Tối đa bạn chỉ nên nhắn 3 lần chia làm 3 nhịp thời gian khác nhau. Nếu sau 3 lần người mua vẫn chọn im lặng thì bạn nên dừng lại để tránh gây phiền hà."
+    },
+    {
+     "hoi": "Làm sao để tự động gửi tin nhắn nhắc khách?",
+     "dap": "Bạn có thể dùng kịch bản soạn sẵn bằng ChatGPT hoặc Claude, sau đó kết nối vào công cụ tự động gửi tin nhắn theo lịch trình đặt trước để tiết kiệm thời gian."
+    }
+   ],
+   "phut": 2,
+   "ngay": "08/12/2026",
+   "iso": "2026-12-08",
+   "anh": "blog/anh-06.jpg"
   }
  ],
  "khoa_hoc": [
