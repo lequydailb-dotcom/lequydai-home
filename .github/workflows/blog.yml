@@ -80,3 +80,40 @@ jobs:
             git pull --rebase origin main
             git push origin HEAD:main
           fi
+      # Thêm 09-12-2026: tự kiểm tra bài đã lên trang. Hỏng thì lần chạy báo lỗi và GitHub gửi thư báo cho anh Đại.
+      - name: Kiem tra bai da len trang
+        if: steps.dang.outputs.slug != ''
+        env:
+          SLUG: ${{ steps.dang.outputs.slug }}
+        run: |
+          python3 - <<'PY'
+          import os, re, sys, time, urllib.request
+          url = f"https://lequydai.com/bai-viet/{os.environ['SLUG']}/"
+          bia = ['học viên của tôi', 'khách của tôi', 'một chị chủ shop', 'một anh chủ shop', 'tôi từng hướng dẫn', 'mình từng hướng dẫn']
+          for lan in range(20):   # chờ trang dựng xong, tối đa khoảng 10 phút
+              try:
+                  t = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'kiem-tra-blog'}), timeout=30).read().decode('utf-8', 'ignore')
+                  loi = []
+                  if not re.search(r'<title>[^<]{10,}</title>', t): loi.append('thiếu tiêu đề')
+                  if not re.search(r'<meta name="description" content="[^"]{30,}"', t): loi.append('thiếu mô tả')
+                  loi += ['có câu bịa: ' + c for c in bia if c in t.lower()]
+                  if loi: print('BÀI CÓ LỖI:', url, '·', '; '.join(loi)); sys.exit(1)
+                  print('Bài đã lên, đủ tiêu đề và mô tả:', url); sys.exit(0)
+              except urllib.error.HTTPError as e:
+                  print('Chưa lên (mã', e.code, '), chờ thêm...')
+              except Exception as e:
+                  print('Chưa mở được:', str(e)[:120])
+              time.sleep(30)
+          print('BÀI CHƯA LÊN TRANG sau 10 phút:', url); sys.exit(1)
+          PY
+      # Báo cho Bing, Yandex và các máy tìm kiếm dùng IndexNow biết có bài mới (Google không nhận cách này, Google tự đọc sitemap.xml).
+      - name: Bao may tim kiem co bai moi
+        if: steps.dang.outputs.slug != ''
+        continue-on-error: true
+        env:
+          SLUG: ${{ steps.dang.outputs.slug }}
+        run: |
+          KHOA=f8892ab8d4f2d4ea8324ca530278551e
+          curl -s -o /dev/null -w "IndexNow tra ve %{http_code}\n" -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"lequydai.com\",\"key\":\"$KHOA\",\"keyLocation\":\"https://lequydai.com/$KHOA.txt\",\"urlList\":[\"https://lequydai.com/bai-viet/$SLUG/\",\"https://lequydai.com/bai-viet/\",\"https://lequydai.com/sitemap.xml\"]}" \
+            https://api.indexnow.org/indexnow
