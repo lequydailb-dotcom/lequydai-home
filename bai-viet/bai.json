@@ -765,6 +765,38 @@
    "ngay": "13/12/2026",
    "iso": "2026-12-13",
    "anh": "blog/anh-10.jpg"
+  },
+  {
+   "slug": "cach-tu-lam-trang-dat-hang-cho-shop-nho",
+   "cd": "Vibe Coding",
+   "tieu_de": "Cách tự làm trang đặt hàng cho shop nhỏ khi không biết code",
+   "bia": "Không cần biết code|Tự làm trang đặt hàng|Gọn nhẹ cho shop nhỏ",
+   "mo_ta": "Hướng dẫn cách tự làm trang đặt hàng đơn giản cho shop nhỏ bằng ChatGPT hoặc Claude, không cần biết code, nhận đơn gọn gàng và tiết kiệm thời gian.",
+   "tra_loi": "Để tự làm trang đặt hàng khi không biết code, bạn chỉ cần mô tả rõ các ô cần điền cho ChatGPT hoặc Claude tạo giúp mã trang web, sau đó gắn liên kết nhận thông tin về bảng tính. Cách làm này vừa dễ làm, hoàn toàn tự động lại giúp tiết kiệm thời gian gom đơn mỗi ngày.",
+   "than": "<p>Bạn đang bán hàng online một mình và mỗi ngày phải ngồi gom từng tin nhắn đặt hàng của khách. Khách thì nhắn thiếu số điện thoại, khách lại quên ghi địa chỉ, khiến bạn mất cả buổi tối chỉ để hỏi đi hỏi lại thông tin gửi hàng. Cách làm cũ vừa tốn công vừa dễ nhầm lẫn. Trong khi đó, việc <b>tự làm trang đặt hàng</b> đơn giản sẽ giúp thông tin tự động đổ về gọn gàng một nơi.</p><p>Nhiều người nghĩ làm web đặt hàng phải thuê người làm web tốn kém hoặc phải rành kỹ thuật. Thực tế hiện nay, bạn hoàn toàn có thể tự tạo một trang thu thập thông tin đơn hàng nhờ sự trợ giúp của ChatGPT hoặc Claude trong vài bước rất dễ làm.</p><h2>Bước 1: Chuẩn bị nội dung cần có trên trang đặt hàng</h2><p>Trước khi bắt đầu, bạn hãy ghi rõ những thông tin cơ bản bạn muốn khách điền. Đừng làm quá rườm rà khiến khách ngại mua, chỉ giữ lại những ô thật sự cần thiết:</p><ul><li>Tên người nhận và số điện thoại.</li><li>Địa chỉ giao hàng cụ thể.</li><li>Phân loại sản phẩm (size, màu sắc hoặc số lượng).</li><li>Ghi chú thêm cho người giao hàng nếu có.</li></ul><p>Ví dụ bạn bán hạt dinh dưỡng đóng hũ, bạn chỉ cần một ô chọn loại hạt nửa ký hay một ký, kèm họ tên và số điện thoại là đủ.</p><h2>Bước 2: Nhờ AI viết mã cho trang đặt hàng</h2><p>Bạn mở ChatGPT hoặc Claude và gõ yêu cầu bằng tiếng Việt bình thường. Bạn hãy dán đoạn yêu cầu đơn giản như sau:</p><p><b>\"Tôi là chủ shop nhỏ, không biết lập trình. Hãy tạo giúp tôi một trang đặt hàng đơn giản bằng một tệp HTML duy nhất, có giao diện đẹp mắt trên điện thoại. Trang gồm các ô: Họ tên, Số điện thoại, Địa chỉ nhận hàng, Danh sách chọn sản phẩm và một nút Đặt hàng ngay.\"</b></p><p>Công cụ AI sẽ viết sẵn toàn bộ đoạn mã cho bạn. Nếu muốn đọc thêm nhiều cách làm công cụ kinh doanh nhỏ, bạn có thể tham khảo thêm <a href=\"/bai-viet/chu-de/vibe-coding/\">các bài về tự làm công cụ không cần biết code</a> mà tôi đã chia sẻ.</p><h2>Bước 3: Lưu và đưa trang lên mạng hoàn toàn miễn phí</h2><p>Sau khi có mã từ AI, bạn làm theo các bước sau:</p><ol><li>Mở phần mềm ghi chú trên máy tính, dán đoạn mã vừa nhận được vào rồi lưu lại với tên dạng index.html.</li><li>Đưa tệp này lên các nền tảng lưu trang web miễn phí như GitHub Pages hoặc Vercel để lấy một đường dẫn gửi cho khách.</li></ol><p>Nếu bạn muốn dữ liệu khách đặt tự động chuyển về bảng tính Google Sheets để dễ quản lý, bạn chỉ cần nhờ ChatGPT hoặc Claude chỉ cách kết nối qua biểu mẫu có sẵn.</p><h2>Lợi ích khi tự làm trang đặt hàng cho shop nhỏ</h2><p>Tự tạo được trang gom đơn đem lại lợi thế rất lớn cho người làm một mình:</p><ul><li><b>Dễ làm:</b> Chỉ cần biết gõ chữ mô tả yêu cầu bằng tiếng Việt, không cần học lập trình phức tạp.</li><li><b>Tự động:</b> Khách tự điền thông tin chuẩn xác, đơn tự lưu vào một bảng tính duy nhất.</li><li><b>Tiết kiệm thời gian:</b> Bạn không còn phải ngồi trực tin nhắn chép tay từng địa chỉ giao hàng.</li></ul><p>Tại ĐẠI LÊ AI, tôi luôn khuyến khích mọi người tận dụng AI để bớt việc vặt hằng ngày. Bạn có thể bấm vào <a href=\"https://hoc.lequydai.com/ba-ngay/dang-ky/\">khoá học thử 3 ngày miễn phí</a> để bắt đầu thực hành ngay. Nếu làm tới bước nào chưa rõ, bạn cứ nhắn tin cho tôi qua Zalo 0972 782 782 hoặc tham gia nhóm Zalo để cùng trao đổi nhé.</p>",
+   "o": [
+    "vibe",
+    "vanhanh"
+   ],
+   "tu_khoa": "tự làm trang đặt hàng",
+   "hoi_dap": [
+    {
+     "hoi": "Tự làm trang đặt hàng có cần trả phí duy trì không?",
+     "dap": "Bạn hoàn toàn có thể dùng các nền tảng lưu trữ miễn phí để chạy trang đặt hàng đơn giản mà không tốn chi phí duy trì hàng tháng."
+    },
+    {
+     "hoi": "Không biết gì về code có tự làm trang đặt hàng được không?",
+     "dap": "Hoàn toàn được. Bạn chỉ cần mô tả bằng tiếng Việt để ChatGPT hoặc Claude viết mã, sau đó làm theo hướng dẫn từng bước để tải lên mạng."
+    },
+    {
+     "hoi": "Dữ liệu khách đặt hàng sẽ chuyển về đâu?",
+     "dap": "Dữ liệu có thể được chuyển thẳng về bảng tính Google Sheets hoặc gửi thông báo về Zalo, giúp bạn theo dõi đơn hàng rất tiện lợi."
+    }
+   ],
+   "phut": 3,
+   "ngay": "14/12/2026",
+   "iso": "2026-12-14",
+   "anh": "blog/anh-11.jpg"
   }
  ],
  "khoa_hoc": [
