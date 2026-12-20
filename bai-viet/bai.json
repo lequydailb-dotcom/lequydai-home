@@ -989,6 +989,38 @@
    "ngay": "20/12/2026",
    "iso": "2026-12-20",
    "anh": "blog/anh-05.jpg"
+  },
+  {
+   "slug": "huong-dan-tao-chatbot-zalo-bao-gia-tu-dong",
+   "cd": "Chatbot Zalo chăm khách",
+   "tieu_de": "Hướng dẫn tạo chatbot Zalo báo giá tự động cho shop nhỏ",
+   "bia": "TỰ ĐỘNG BÁO GIÁ|TẠO CHATBOT ZALO|TIẾT KIỆM THỜI GIAN",
+   "mo_ta": "Xem hướng dẫn tạo chatbot Zalo giúp shop tự động gửi bảng giá và tư vấn cho khách ngay lập tức, tiết kiệm thời gian mỗi ngày.",
+   "tra_loi": "Bài viết hướng dẫn tạo chatbot Zalo đơn giản để tự động gửi giá sản phẩm cho khách chỉ qua 4 bước: chuẩn bị bảng giá, dùng ChatGPT hoặc Claude soạn câu trả lời, thiết lập kịch bản từ khóa và kiểm tra thực tế. Cách làm này dễ thực hiện, giúp bạn không bỏ lỡ khách khi đang bận rộn.",
+   "than": "<p>Bạn đang bán hàng online một mình trên Zalo, vừa đóng gói hàng vừa nghe điện thoại reo liên tục vì tin nhắn hỏi giá? Cách cũ là bạn phải bấm bàn phím gõ từng câu quen thuộc từ sáng tới khuya, vừa mỏi tay vừa dễ sót đơn khi đang bận việc nhà. Cách mới là để hệ thống trả lời tự động ngay lập tức, khách hỏi là có giá liền mà bạn không cần chạm vào điện thoại.</p><h2>Chuẩn bị bảng giá và thông tin sản phẩm gọn gàng</h2><p>Trước khi bắt tay vào cài đặt, việc đầu tiên bạn cần làm là gom toàn bộ thông tin giá bán về một chỗ. Ví dụ bạn bán đồ ăn vặt, hãy ghi rõ từng món kèm theo trọng lượng, giá niêm yết và chính sách miễn phí giao hàng nếu có.</p><p>Thông tin càng ngắn gọn, rõ ràng thì khách đọc càng dễ hiểu. Tránh viết câu chữ quá dài dòng khiến người mua lười đọc rồi lại quay sang hỏi lại từ đầu.</p><h2>Nhờ AI soạn thảo nội dung báo giá niềm nở</h2><p>Nhiều bạn ngại chatbot vì sợ máy móc trả lời cộc lốc làm phật ý người mua. Để khắc phục điều này, bạn hãy đưa danh sách sản phẩm vào ChatGPT hoặc Claude rồi nhờ viết thành những câu báo giá ngắn gọn nhưng ấm áp và lịch sự.</p><p>Công cụ này sẽ giúp bạn tạo ra các mẫu câu chào hỏi tự nhiên, vừa gửi đúng giá niêm yết vừa khéo léo gợi ý khách chọn thêm các sản phẩm đi kèm để được ưu đãi.</p><h2>Các bước trong hướng dẫn tạo chatbot Zalo báo giá</h2><p>Nếu bạn muốn bắt đầu ngay, bài hướng dẫn tạo chatbot zalo này sẽ chia nhỏ quy trình thành các bước cực kỳ dễ làm như sau:</p><ol><li><b>Bước 1:</b> Liệt kê danh sách các từ khách hay hỏi như \"giá\", \"bao nhiêu\", \"báo giá\", \"ship\", \"tư vấn\".</li><li><b>Bước 2:</b> Đưa nội dung báo giá đã chuẩn bị vào công cụ <a href=\"/zalo-ai/\">Zalo AI trả lời khách trên Zalo</a> tương ứng với từng từ khóa.</li><li><b>Bước 3:</b> Gắn thêm hình ảnh bảng giá hoặc danh mục sản phẩm để khách bấm vào xem trực quan hơn.</li><li><b>Bước 4:</b> Dùng một số điện thoại phụ nhắn thử vào shop để kiểm tra xem máy gửi tin có mượt và đúng ngữ cảnh hay chưa.</li></ol><h2>Bí quyết giúp shop tiết kiệm thời gian khi tư vấn</h2><p>Giả sử shop của bạn mỗi tối nhận được vài chục lượt hỏi giá son môi hay quần áo, việc trả lời tự động sẽ giúp bạn tiết kiệm thời gian vô cùng lớn. Tuy nhiên, sau khi gửi giá, bạn nên cài đặt thêm một câu hỏi mở như \"Bạn muốn shop tư vấn thêm màu nào ạ?\" để giữ chân người mua.</p><p>Khi khách có thắc mắc kỹ hơn, bạn chỉ việc tiếp quản cuộc trò chuyện để chốt đơn mà không mất công làm những việc lặp lại. Bạn cũng có thể tham gia <a href=\"https://hoc.lequydai.com/ba-ngay/dang-ky/\">khoá học thử 3 ngày miễn phí</a> để tự tay dựng hệ thống chăm sóc khách hàng này.</p><p>Nếu bạn muốn tìm hiểu kỹ hơn về giải pháp tự động hóa từ ĐẠI LÊ AI hoặc còn chỗ nào chưa rõ khi cài đặt, bạn cứ nhắn tin cho tôi qua Zalo 0972 782 782 hoặc vào nhóm Zalo để được giải đáp cụ thể nhé.</p>",
+   "o": [
+    "zaloai",
+    "vanhanh"
+   ],
+   "tu_khoa": "hướng dẫn tạo chatbot zalo",
+   "hoi_dap": [
+    {
+     "hoi": "Tạo chatbot Zalo có cần biết lập trình không?",
+     "dap": "Hoàn toàn không cần biết lập trình. Bạn chỉ cần chuẩn bị nội dung câu trả lời, sau đó cài đặt từ khóa theo các nút bấm có sẵn trên hệ thống là xong."
+    },
+    {
+     "hoi": "Khách viết tắt như \"ib giá\" hay \"bn\" thì máy có hiểu không?",
+     "dap": "Có. Khi thiết lập từ khóa, bạn chỉ cần thêm các từ viết tắt phổ biến vào danh sách là hệ thống sẽ tự động nhận diện và gửi bảng giá ngay."
+    },
+    {
+     "hoi": "Tôi có thể trực tiếp nhắn tin khi máy đang chạy không?",
+     "dap": "Được. Bạn có thể mở ứng dụng ra và trả lời khách bất cứ lúc nào, tin nhắn tự động sẽ không làm ảnh hưởng đến việc trao đổi riêng của bạn."
+    }
+   ],
+   "phut": 3,
+   "ngay": "21/12/2026",
+   "iso": "2026-12-21",
+   "anh": "blog/anh-06.jpg"
   }
  ],
  "khoa_hoc": [
