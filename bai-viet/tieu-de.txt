@@ -3,7 +3,6 @@
 # Chuyên mục phải đúng một trong: Công cụ AI miễn phí · Chatbot Zalo chăm khách · Làm video bằng AI · Vận hành bằng Agent · Vibe Coding
 # Từ khoá chính = đúng cụm chữ khách của anh sẽ gõ lên Google. Tiêu đề phải chứa từ khoá đó.
 # Hết danh sách, Gemini tự chọn chủ đề và từ khoá theo 5 chuyên mục.
-Chatbot Zalo chăm khách | Lời chào kết bạn Zalo cho người bán hàng: mẫu ngắn, khách dễ đồng ý | lời chào kết bạn zalo
 Chatbot Zalo chăm khách | Tạo chatbot cho Zalo cá nhân hay Zalo OA: người bán nhỏ nên chọn cái nào | tạo chatbot cho zalo
 Chatbot Zalo chăm khách | Chatbot Zalo bán hàng: 7 câu khách hỏi nên cài trả lời sẵn | chatbot zalo bán hàng
 Công cụ AI miễn phí | Cách chuyển văn bản thành giọng nói tiếng Việt tự nhiên bằng AI | chuyển văn bản thành giọng nói
