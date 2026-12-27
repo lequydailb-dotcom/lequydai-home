@@ -3,7 +3,6 @@
 # Chuyên mục phải đúng một trong: Công cụ AI miễn phí · Chatbot Zalo chăm khách · Làm video bằng AI · Vận hành bằng Agent · Vibe Coding
 # Từ khoá chính = đúng cụm chữ khách của anh sẽ gõ lên Google. Tiêu đề phải chứa từ khoá đó.
 # Hết danh sách, Gemini tự chọn chủ đề và từ khoá theo 5 chuyên mục.
-Công cụ AI miễn phí | Cách biến ghi âm thành bài viết bán hàng bằng AI | biến ghi âm thành bài viết
 Vận hành bằng Agent | Cách tự động hoá việc bán hàng online bằng AI khi làm một mình | tự động hoá bán hàng bằng AI
 Vận hành bằng Agent | Trợ lý AI cho người bán hàng online làm được những việc gì | trợ lý ai cho người bán hàng
 Làm video bằng AI | Cách tạo video TikTok bán hàng bằng AI cho người mới | tạo video TikTok bằng AI
