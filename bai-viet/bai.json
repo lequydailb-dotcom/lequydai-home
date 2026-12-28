@@ -1245,6 +1245,38 @@
    "ngay": "28/12/2026",
    "iso": "2026-12-28",
    "anh": "blog/anh-14.jpg"
+  },
+  {
+   "slug": "tu-dong-hoa-ban-hang-bang-ai-khi-lam-mot-minh",
+   "cd": "Vận hành bằng Agent",
+   "tieu_de": "Cách tự động hoá bán hàng bằng AI khi kinh doanh một mình",
+   "bia": "BÁN HÀNG MỘT MÌNH|TỰ ĐỘNG BẰNG AI|TIẾT KIỆM THỜI GIAN",
+   "mo_ta": "Hướng dẫn cách tự động hoá bán hàng bằng AI giúp người bán hàng một mình tiết kiệm thời gian, trả lời khách liền tay và chốt đơn dễ dàng hơn.",
+   "tra_loi": "Tự động hoá bán hàng bằng AI khi làm một mình là việc dùng các công cụ thông minh để thay bạn viết bài, tư vấn sản phẩm và nhắc lịch chăm khách. Bạn chỉ cần đưa thông tin chuẩn một lần vào ChatGPT hoặc Claude để trợ lý tự động xử lý các khâu lặp lại mỗi ngày.",
+   "than": "<p>Bạn đang bán hàng online một mình và luôn trong tình trạng điện thoại kêu liên tục từ sáng đến khuya. Vừa canh trả lời khách hỏi mẫu, vừa kiểm tra còn hàng hay hết, rồi lại loay hoay nghĩ xem hôm nay đăng bài gì. Cách làm cũ này khiến bạn kiệt sức, dễ sót tin nhắn và không còn chút thời gian nào nghỉ ngơi. Khi biết sắp xếp quy trình mới, bạn hoàn toàn có thể để máy móc làm thay các việc lặp lại, giữ cho cửa hàng luôn chạy đều đặn ngay cả khi bạn đang ngủ.</p><h2>Tự động hoá bán hàng bằng AI bắt đầu từ đâu?</h2><p>Nhiều người nghĩ làm tự động là cần biết kỹ thuật phức tạp, nhưng thực ra rất dễ làm. Bạn chỉ cần gom các câu hỏi quen thuộc mà khách hay hỏi mỗi ngày thành một bảng thông tin rõ ràng. Sau đó, giao dữ liệu này cho ChatGPT hoặc Claude đóng vai người trực bán hàng để trả lời khách chuẩn xác theo đúng ý bạn.</p><p>Ví dụ bạn bán trà thảo mộc tại nhà. Khách thường xuyên hỏi loại trà này dễ ngủ không, vị ngọt hay nhạt, cách pha như thế nào. Thay vì ngồi gõ từng câu trả lời giống hệt nhau cả ngày, bạn đưa danh sách câu hỏi và câu trả lời mẫu này vào công cụ AI. Mỗi khi có khách nhắn đến, trợ lý sẽ tự động gợi ý câu đối đáp chuẩn chỉ trong chớp mắt.</p><h2>Ba bước tự động hoá bán hàng bằng AI cho shop nhỏ</h2><ol><li><b>Gom thông tin sản phẩm vào một chỗ:</b> Viết rõ công dụng, giá bán, phí giao hàng và chính sách đổi trả vào một tài liệu đơn giản để máy đọc hiểu.</li><li><b>Tạo kịch bản tư vấn bằng AI:</b> Nhờ ChatGPT hoặc Claude đóng vai trợ lý bán hàng, huấn luyện cách chào đón thân thiện và giải đáp đúng thắc mắc quen thuộc của khách.</li><li><b>Tự động hoá khâu chăm sóc sau mua:</b> Cài đặt sẵn lời cảm ơn và hướng dẫn sử dụng gửi đi khi khách nhận hàng để tạo thiện cảm tự nhiên.</li></ol><p>Để hiểu rõ hơn cách chia việc cho từng trợ lý số phụ trách các khâu khác nhau, bạn có thể xem thêm <a href=\"/bai-viet/chu-de/van-hanh-bang-agent/\">các bài về giao việc cho trợ lý AI</a> mà tôi đã chia sẻ chi tiết.</p><h2>Lợi ích khi đưa AI vào quy trình bán hàng hằng ngày</h2><p>Lợi ích lớn nhất là tiết kiệm thời gian và không lo bỏ lỡ khách lạ. Dù bạn bận việc nhà hay đang đóng gói hàng hoá, trợ lý số vẫn tiếp nhận câu hỏi ngay lập tức. Câu trả lời luôn đồng đều, không bị quên trước quên sau hay gắt gỏng khi mệt mỏi.</p><p>Tại ĐẠI LÊ AI, tôi luôn khuyến khích các bạn bán hàng một mình bắt đầu từ những bước nhỏ nhất. Đừng cố làm hệ thống quá lớn ngay từ đầu, hãy tự động hoá khâu nào làm bạn mất thời gian nhất trước. Bạn có thể bắt đầu làm quen với phương pháp này qua <a href=\"https://hoc.lequydai.com/ba-ngay/dang-ky/\">khoá học thử 3 ngày miễn phí</a> để tự tay dựng trợ lý cho shop của mình.</p><p>Nếu bạn gặp vướng mắc khi thiết lập các khâu tư vấn tự động, hãy nhắn tin trực tiếp qua Zalo 0972 782 782 hoặc tham gia nhóm Zalo để cùng trao đổi nhé.</p>",
+   "o": [
+    "vanhanh",
+    "congcu"
+   ],
+   "tu_khoa": "tự động hoá bán hàng bằng AI",
+   "hoi_dap": [
+    {
+     "hoi": "Người không rành công nghệ có làm tự động hoá bán hàng bằng AI được không?",
+     "dap": "Hoàn toàn làm được. Các công cụ hiện nay dùng tiếng Việt rất dễ, bạn chỉ cần gõ yêu cầu như đang nói chuyện bình thường để giao việc cho máy."
+    },
+    {
+     "hoi": "Cần chuẩn bị những gì trước khi thiết lập bán hàng tự động?",
+     "dap": "Bạn chỉ cần chuẩn bị sẵn bảng giá, công dụng sản phẩm và các câu hỏi khách thường hỏi nhất để nạp vào ChatGPT hoặc Claude."
+    },
+    {
+     "hoi": "AI trả lời khách có bị cứng nhắc như chatbot cũ không?",
+     "dap": "Không bị cứng nhắc. Nếu bạn đưa mẫu câu nói chuyện tự nhiên vào kịch bản, trợ lý sẽ đối đáp khéo léo và mềm mại như người thật."
+    }
+   ],
+   "phut": 3,
+   "ngay": "29/12/2026",
+   "iso": "2026-12-29",
+   "anh": "blog/anh-13.jpg"
   }
  ],
  "khoa_hoc": [
